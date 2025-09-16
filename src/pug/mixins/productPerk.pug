@@ -1,0 +1,16 @@
+mixin productPerk(imageSrc, imageAlt, title, price, icons)
+    .product__perk
+        .product__perk-images
+            img(src=imageSrc, alt=imageAlt)
+        .product__perk-content
+            h4= title
+            .product__perk-info
+                .product__perk-price= price
+                .product__perk-icons
+                    each icon in icons
+                        .product__perk-ic
+                            img(src=icon.src, alt=icon.alt)
+                .product__perk-buy
+                    button.product__perk-btn.btn-min
+                    input.product__perk-sum(type="text")
+                    button.product__perk-btn.btn-plus

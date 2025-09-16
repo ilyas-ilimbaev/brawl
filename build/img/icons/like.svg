@@ -1,0 +1,14 @@
+<svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<mask id="mask0_69_3285" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="15" height="15">
+<rect width="15" height="15" fill="url(#pattern0_69_3285)"/>
+</mask>
+<g mask="url(#mask0_69_3285)">
+<rect width="15" height="15" fill="#1ED600"/>
+</g>
+<defs>
+<pattern id="pattern0_69_3285" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_69_3285" transform="scale(0.01)"/>
+</pattern>
+<image id="image0_69_3285" width="100" height="100" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAAEKElEQVR4nO2dTahOQRiAH25uSEKUspb8LIiIy8JCpPykPhsWrsjCRklSlAWRIlkgVmThZ4H8LHSViCTdKKQsSH6zwS0hGY3G1134jnNm3vOdceZ96t3OmTNPM+fMO3PmgKIoiqIoipI2k4EVQMPFcmBc1ZVKkeHAVcD8Jb4BO4GBVVcyJQ63kNE/jlddyZR4k0OIjY1VVzQVTM74CkyvurIpYArEA6Cj6grXHVMw1lVd4bpjCsZbYFjVla4zxiM2VV3pOmM84rk+S+ISYtysXolIyGW1EZeQ78AolRKPEAN0q5C4hFxQIXEJ+QAMUCnxCDHAeBUSl5DVKiQuIdtUiBxTBYQcVCFyXBMQckqFyLBIQIaNYyoknA7goZCQ3SoknLVCMowrSwlgKPBKUMhctRHGdkEZP4ERKsSfMcAnQSHPVEb5m+JMgTitQvyZ4NYwJIVsUSH+XBSWYWN+HYUMBrr67TqXigWubMu8EmQYYH0J9c4Ti4EpZWwCnwm8KKmx/uyhmgPcLfEapsKw+5L3ACMlZAxx22nKrvSXCBrOlBzv3SgQRFcEN2JqFN9CpSyJ4CZMDXuK9/BV1oM29djjK2RSBJU3NYx3vm9fYzMK7fF4FdwfQWOYSMJ+wFqYQRkFnvEorxFBQ5hIwi6+edGX0UNUCN5C7KTYi1aTwl4VQkgPsXk7L3pbFGhFaQ/BS8arkO8ge1oUaocyFYKXkF0EcDaj4M6CZelDnd+9I2gF82iGEPtarELI3TP6JNb3d2dcwE4cVQi5hSxEgM0ZFyhqO/Uh6z4wOlRId8YFlqkQikrpCf1eZZng52Kp9xDjYlWIkLkZBdvhTIVQWMjtECGTBPfMag+huXmv6BtqrozvERWC77BlV2O96Mwo1E4ai6A9hGbbLSUAqYyvCqHZdrNDhEhlfFUIzc0Odoc/VWd8VQheQ33ujO9nFULRh/kP9yErMWR8tYfADgQ4kiGkyPt06kL2SR3zIZXxTVXIU7fpUAypjG8j0WfGNITpFprgpCjEAI+kz39cKpTxTVWIAVZKCpHK+KYs5JykEKmMb8pCXkoKkcr4pizkq6SQQS6HH7rHt5H4jndRPgtkfFMWclNWh0zGN2UhW6WFSGR8UxXS544MEUUi45uqkA2UwBmBjG+KQg5QEhIZ35SEfCyrZ0hmfOsu5BNwwx14I/7MKCPjW3chJ2kjawQyvo0EZuMjaBMSGd+6CzHALNpEVsa31627/yvuRNBgpuQQXRnMQk91IJeQtv1pNCvjq0HzXyVt+8toZ0bGVyJu/WWIO1/yNaPc4lOExyXezMQW19wbQUPniXv9jiv8L4//7h+XMq7Z4SalMfeU6xLfDvpiX3GfuO0toTfyGjiU87+1M4AT7mBk6aNkfRecrrhXef3HlaIoiqIoiqIoiqJQV34Br9qsO1qtNJ8AAAAASUVORK5CYII="/>
+</defs>
+</svg>

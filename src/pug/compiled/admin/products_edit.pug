@@ -1,0 +1,110 @@
+extends ../../layouts/main_admin.pug
+
+block variables
+    - const title = "Продукты";
+    - const currentPage = 'products.html';
+    - const showGamesHeader = true;
+block styles
+    link(rel="stylesheet", href="../css/admin/admin.min.css")
+block content
+    .wrapper
+        include ../../blocks/header_admin.pug
+        main.main
+            .large-container
+                .main__wrap
+                    include ../../sections/sidenav-admin.pug
+                    .content
+                        include ../../dashboard/products_edit.pug
+                        .modal.modal-banner
+                            .modal-wrapp.fill.br-20
+                                .modal-close
+                                .modal-content
+                                    form.modal-banner__bannerForm.bannerForm
+                                        .bannerForm-images
+                                            img(src="@imgAdmin/games/zenless/zenless-zone-zero.jpg", alt="zenless-zone-zero")
+                                            button.admpnl__btn-edit.pos-ab-tl-50.ic.--big
+                                            input.pos-ab-center(type="file" accept="image/png, image/jpeg, image/jpg, image/webp")
+                                        .bannerForm-item.mb-10.d-flex-st.gap-10.justify-center
+                                            p https://donatov.net/love-and-deepspace
+                                            input(type="text" name="BannerLink" placeholder="https://donatov.net/love-and-deepspace")
+                                            button.admpnl__btn-edit.pos-rel.ic.--sm
+                                        .bannerForm-item.mb-10.d-flex-st.gap-10.justify-center
+                                            p метатег alt
+                                            input(type="text" name="BannerMetateg" placeholder="метатег alt")
+                                            button.admpnl__btn-edit.pos-rel.ic.--sm
+                                        .d-flex-st.justify-flex-end.gap-15
+                                            button.admpnl__btn-act.admpnl__btn-confirm.fill-pblue 
+                                                svg(width='20', height='20', viewBox='0 0 20 20', fill='none', xmlns='http://www.w3.org/2000/svg', xmlns:xlink='http://www.w3.org/1999/xlink')
+                                                    mask#mask0_299_23(style='mask-type:alpha', maskUnits='userSpaceOnUse', x='0', y='0', width='20', height='20')
+                                                        rect(width='20', height='20', fill='url(#pattern0_299_23)')
+                                                    g(mask='url(#mask0_299_23)')
+                                                        rect(width='20', height='20', fill='white')
+                                                    defs
+                                                        pattern#pattern0_299_23(patternContentUnits='objectBoundingBox', width='1', height='1')
+                                                            use(xlink:href='#image0_299_23', transform='scale(0.01)')
+                                                                image#image0_299_23(width='100', height='100', xlink:href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAABx0lEQVR4nO3aMYoUQRhH8YdoKHzUph7B1EQwWLyB5p5ETyB9AC/gIbyALIKRt5AFQXYjZWRhBmRxmVZw6t9V7weVfzWP6ma6GyRJkiRJkiRJkiRJkk7vIfAOuASugffAWYc5BDTgM7C7tT4C9/yFTquAT3+IcVhPTzzP1NodJ+P39aL3kLNoK2L8AB71HnQGbUWMm/W696AzqCP3jMNaeg86gzJGDmMEMUYQYwQxRhBjBDFGEGMEMUYQYwQxRhBjBCmfTeUoY+QoY+QoY+QoY+QoY+QoY+QoY+QoY+SoUWPcZ9zvpt6yETcfCL8BvgI/gQvgCdvQRovBPsbtDVwB52RrI8ZgfzJ2G4vSRo3xYH+Z2m0oShs1xsHFkY0lRWmjx2B/A7/aQJQ2Q4yDZ8D3FVGed5qvRv2fscUoNWOM1Cg1c4y0KGWMnChljJwoZYycKGWMnChljJwoZYycKGWMnChljJwoZYycKGWMnChljJwoZYz/73zl+5SXM73P2MJJ2c3+1HZrUZbeGxjRv0ZZeg8+sr+NsvQeeAZroyy9B53JsShL7wFndFeUpfdgM3sMfAC+AV+AV70HkiRJkiRJkiRJkiRJxPgFFxnvlaWym3MAAAAASUVORK5CYII=')
+                                            button.admpnl__btn-act.admpnl__btn-undo.fill-pblue 
+                                                svg(width='108', height='108', viewBox='0 0 108 108', fill='none', xmlns='http://www.w3.org/2000/svg')
+                                                    path(fill-rule='evenodd', clip-rule='evenodd', d='M54 108C83.8234 108 108 83.8234 108 54C108 24.1766 83.8234 0 54 0C43.287 0 33.3027 3.11963 24.9058 8.5C9.92708 18.0978 0 34.8896 0 54C0 83.8234 24.1766 108 54 108ZM27 87C9.37334 72.3988 7.16613 44.845 20.3784 27C22.2696 24.4456 24.4768 22.0901 27 20C27.4953 19.5897 27.9954 19.1916 28.5 18.8056C44.9992 6.18582 66.304 6.58395 82.5 20C99.9629 34.4655 102.292 61.644 89.486 79.5C87.5156 82.2475 85.187 84.7742 82.5 87C82.1162 87.3179 81.7296 87.6285 81.3402 87.9317C64.7946 100.819 43.3075 100.508 27 87Z', fill='#F40000')
+                                                    path(d='M27 20C24.4768 22.0901 22.2696 24.4456 20.3784 27L81.3402 87.9317C81.7296 87.6285 82.1162 87.3179 82.5 87C85.187 84.7742 87.5156 82.2475 89.486 79.5L28.5 18.8056C27.9954 19.1916 27.4953 19.5897 27 20Z', fill='#F40000')
+                        .modal.modal-guides
+                            .modal-wrapp.fill-pblue.br-10
+                                .modal-close
+                                .modal-content
+                                    form.modal-guides__guidesForm.guidesForm
+                                        .d-flex-st.gap-30.mb-10
+                                            .formItem.guidesForm-poster.fill-gblue
+                                                input.pos-ab-center(type="file" accept="image/png, image/jpeg, image/jpg, image/webp")
+                                                button.admpnl__btn-add.notext +
+                                            .item.w-100-prcnt
+                                                .formItem.fill-gblue.br-20
+                                                    input.pd-15.f-14-300(type="text" placeholder="Название товара")
+                                                    button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                                .formItem.fill-gblue.br-20
+                                                    input.pd-15.f-14-300(type="text" placeholder="Стоимость за единицу")
+                                                    button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                                .formItem.fill-gblue.hiddenItem.br-20
+                                                    input.pd-15.f-14-300(type="text" placeholder="Игра")
+                                                    button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                                    .formItem-hidden
+                                                        .formItem-hidden__header
+                                                            input(type="text" placeholder="Поиск...")
+                                                        .sliderWrapp
+                                                            .swiper.mySwiper
+                                                                .swiper-wrapper
+                                                                    .swiper-slide
+                                                                        ul.formItem-list
+                                                                            li Arena Breakout
+                                                                            li Apex Legends
+                                                                            li ASTRA: Knights of Veda
+                                                                            li Aether Gazer
+                                                                            li Battle.net
+                                                                            li Blood Strike
+                                                                            li BlockmanGo
+                                                            .swiper-scrollbar
+                                        .sliderWrapp
+                                            .swiper.mySwiper
+                                                .swiper-wrapper
+                                                    .swiper-slide.formItem.fill-gblue.pd-10-17.br-20.mb-10
+                                                        .d-flex-st.gap-10.mb-5
+                                                            img.wh-35(src="@imgAdmin/icons/warning.svg", alt="Информация об ограничениях")
+                                                            p.f-14-300 Информация об ограничениях
+                                                            button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                                        .formItem.mb-10
+                                                            button.admpnl__btn-add.text.pd-9-0 Добавить изображение
+                                                            input.pos-ab-center(type="file" accept="image/png, image/jpeg, image/jpg, image/webp")
+                                                        .formItem
+                                                            p.f-14-400 А ещё акционеры крупнейших компаний смешаны с не уникальными данными до степени совершенной неузнаваемости, из-за чего возрастает их статус бесполезности. В целом, конечно, убеждённость некоторых оппонентов обеспечивает актуальность инновационных методов управления процессами. Принимая во внимание показатели успешности, синтетическое тестирование обеспечивает широкому кругу (специалистов) участие в формировании переосмысления внешнеэкономических политик.
+                                                            input.pd-15.f-14-400(type="text" placeholder="Информация об ограничениях")
+                                                    .swiper-slide.formItem.fill-gblue.pd-10-17.br-20
+                                                        .d-flex-st.gap-10.mb-5
+                                                            img.wh-35(src="@imgAdmin/icons/box.svg", alt="Информация о составе пака")
+                                                            p.f-14-300 Информация о составе пака
+                                                            button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                                        .formItem.mb-10
+                                                            button.admpnl__btn-add.text.pd-9-0 Добавить изображение
+                                                            input.pos-ab-center(type="file" accept="image/png, image/jpeg, image/jpg, image/webp")
+                                                        .formItem
+                                                            p.f-14-400 А ещё акционеры крупнейших компаний смешаны с не уникальными данными до степени совершенной неузнаваемости, из-за чего возрастает их статус бесполезности. В целом, конечно, убеждённость некоторых оппонентов обеспечивает актуальность инновационных методов управления процессами. Принимая во внимание показатели успешности, синтетическое тестирование обеспечивает широкому кругу (специалистов) участие в формировании переосмысления внешнеэкономических политик.
+                                                            input.pd-15.f-14-400(type="text" placeholder="Информация о составе пака")
+                                            .swiper-scrollbar

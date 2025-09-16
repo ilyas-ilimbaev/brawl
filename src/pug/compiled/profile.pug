@@ -1,0 +1,34 @@
+extends ./../layouts/main.pug
+
+block variables
+    - const title = "Мамкина Киберкотлетка";
+block styles
+    link(rel="stylesheet", href="css/pages/profile.min.css")
+block content
+    .wrapper
+        include ./../blocks/header.pug
+        main.main
+            .large-container
+                .main__wrap
+                    include ./../sections/sidenav.pug
+                    include ./../sections/profile.pug
+        .popup.mini.lk
+            .popup__wrapper
+                .popup__close
+                    svg(width='11', height='12', viewBox='0 0 11 12', fill='none', xmlns='http://www.w3.org/2000/svg')
+                        path(d='M0.70025 0.799999H2.54025L5.46825 4.896L8.39625 0.799999H10.2683L6.47625 6.176L10.5723 12H8.68425L5.46825 7.536L2.26825 12H0.42825L4.50825 6.24L0.70025 0.799999Z', fill='#F4B000')
+                .popup__desc
+                    p Заказ выполняется, ожидайте, через 30 минут вы сможете написать нам и мы вам поможем, если что-то пошло не так
+                    //- p Совершайте покупки в нашем сервисе и получайте опыт. Каждый потраченный рубль приравнивается к одной единице опыта. С каждым уровнем Вам открывается доступ к новым рамкам и аватарам, постоянным накопительным скидкам, а так же  Вы поулчаете подрачные купоны.
+            .popup__overlay
+        .popup.st.active
+            .popup__wrapper
+                .popup__close
+                    svg(width='11', height='12', viewBox='0 0 11 12', fill='none', xmlns='http://www.w3.org/2000/svg')
+                        path(d='M0.70025 0.799999H2.54025L5.46825 4.896L8.39625 0.799999H10.2683L6.47625 6.176L10.5723 12H8.68425L5.46825 7.536L2.26825 12H0.42825L4.50825 6.24L0.70025 0.799999Z', fill='#F4B000')
+                .popup__desc
+                    .popup__desc-img
+                        img(src="@img/games/genshin/genshin.jpg", alt="genshin")
+                    p Жди меня здесь мне от тебя нужно будет подверждение почты БРОУУУУ
+                button.popup__btn.popup__btn-close Закрыть
+            .popup__overlay

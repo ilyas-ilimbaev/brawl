@@ -1,0 +1,101 @@
+.admpnl
+    .admpnl__row
+        .admpnl__col.fill
+            .stats.recent-purch
+                h2.br-20 Недавние покупки
+                .admpnl__list.list-item-divider
+                    .admpnl-list__item.gap-30
+                        .prod.col-2
+                            .admpnl-list__item-img.prod-img
+                                img(src="@imgAdmin/product/mihoyo.jpg", alt="mihoyo")
+                            .prod-list
+                                .prod-item
+                                    .prod-item__data
+                                        .prod-item__img
+                                            img(src="@imgAdmin/product/perks/crystals-1980-260.png", alt="1980+260 Кристаллов")
+                                        .prod-item__title 1980+260 Кристаллов
+                                        .prod-item__price 2259
+                                    .prod-item__count х1
+                                .prod-item
+                                    .prod-item__data
+                                        .prod-item__img
+                                            img(src="@imgAdmin/product/perks/blagosloveniye-poloy-luny.png", alt="Благословение полой луны")
+                                        .prod-item__title Благословение полой луны
+                                        .prod-item__price 388
+                                    .prod-item__count х1
+                                .prod-item
+                                    .prod-item__data
+                                        .prod-item__img
+                                            img(src="@imgAdmin/product/perks/blagosloveniye-poloy-luny.png", alt="300+30 Кристаллов")
+                                        span.prod-item__title 300+30 Кристаллов
+                                        .prod-item__price 391
+                                    .prod-item__count х3
+                        .buyer.col-2
+                            .admpnl-list__item-img.buyer-img
+                                img(src="@imgAdmin/users/mamkina-kiberkotleta.jpg", alt="Мамкина Киберкотлетка")
+                            .buyer-cont
+                                .buyer-data
+                                    .buyer-name Мамкина Киберкотлетка
+                                    .buyer-info
+                                        .buyer-date 30.11.2024
+                                        .buyer-time 22 : 00
+                                .buyer-actions
+                                    button.buyer-sum(type="button") 3820
+                                    a.buyer-link(href="#") К заказу
+                        button.admpnl-move(type="button")
+        .admpnl__col
+            .stats.most-purch.fill
+                h2.br-20 Чаще всего покупают
+                .admpnl__list
+                    .admpnl-list__item
+                        .prod.col-1
+                            .prod-item
+                                .admpnl-list__item-img.prod-img
+                                    img(src="@imgAdmin/product/mihoyo.jpg", alt="mihoyo")
+                                .prod-item__data
+                                    .prod-item__img
+                                        img(src="@imgAdmin/product/perks/crystals-1980-260.png", alt="1980+260 Кристаллов")
+                                    .prod-item__title 1980+260 Кристаллов
+                                    .prod-item__price 2259
+                            .prod-stat
+                                .prod-stat__item.daily
+                                    span За сегодня:&nbsp
+                                    span.count 5 единиц
+                                .prod-stat__item.monthly
+                                    span За месяц:&nbsp
+                                    span.count 150 единиц
+                                .prod-stat__item.total
+                                    span За все время:&nbsp
+                                    span.count 1580 единиц
+
+            .stats.user-stats.fill
+                h2.br-20 Статистика пользователей
+                .stats-item
+                    span Сейчас на сайте:&nbsp
+                    span.count 38
+                    span &nbspпосетителей
+                .stats-group
+                    .stats-cat.visitors
+                        <h4>Посетители:</h4>
+                        .stats-cat__list
+                            .stats-cat__item.daily
+                                span За сегодня:&nbsp
+                                span.count 853
+                            .stats-cat__item.monthly
+                                span За месяц:&nbsp
+                                span.count 35 971
+                            .stats-cat__item.total
+                                span За все время:&nbsp
+                                span.count 458 731
+                    .stats-cat.registrations
+                        <h4>Регистрации:</h4>
+                        .stats-cat__list
+                            .stats-cat__item.daily
+                                span За сегодня:&nbsp
+                                span.count 18
+                            .stats-cat__item.monthly
+                                span За месяц:&nbsp
+                                span.count 438
+                            .stats-cat__item.total
+                                span За все время:&nbsp
+                                span.count 4635

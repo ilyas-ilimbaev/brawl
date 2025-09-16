@@ -1,0 +1,77 @@
+.topup
+    .topup__title-wrap
+        h1.topup__title Пополнение баланса
+    .topup__wrap
+        .topup__col
+            .topup__desc-wrap
+                .topup__desc
+                    p Для совершения покупки пополнение баланса не обязательно. Оплатить заказ Вы можете на прямую со страницы товара. Так же обращаем Ваше внимание, что при осуществелии покупки с баланса акканута не будет начилен кэшбэк.
+            .topup__methods
+                h2.topup__methods-title Выберите способ оплаты:
+                .topup__methods-list
+                    .topup__methods-item
+                        .topup__methods-images
+                            img(src="@img/icons/payment-methods/sbp.svg", alt="sbp")
+                        .topup__methods-commn 3%
+                        p Комиссия
+                    .topup__methods-item
+                        .topup__methods-images
+                            img(src="@img/icons/payment-methods/spbqr.svg", alt="sbpqr")
+                        .topup__methods-commn 3%
+                        p Комиссия
+                    .topup__methods-item
+                        .topup__methods-images
+                            img(src="@img/icons/payment-methods/card.svg", alt="card")
+                        .topup__methods-commn 3%
+                        p Комиссия
+                    .topup__methods-item
+                        .topup__methods-images
+                            img(src="@img/icons/payment-methods/card_rub.svg", alt="card rub")
+                        .topup__methods-commn 4%
+                        p Комиссия
+                    .topup__methods-item
+                        .topup__methods-images
+                            img(src="@img/icons/payment-methods/binance.svg", alt="binance")
+                        .topup__methods-commn 1%
+                        p Комиссия
+                    .topup__methods-item
+                        .topup__methods-images
+                            img(src="@img/icons/payment-methods/crypto.svg", alt="crypto")
+                        .topup__methods-commn 0%
+                        p Комиссия
+            p.topup__expl.desc Пополняя баланс, Вы соглашаетесь с условиями предоставления услуг, политикой возврата и политикой обработки данных.
+        .topup__col
+            .topup__op.repln
+                .topup__op-btn-wrap
+                    button.topup__op-btn Пополнение
+                .topup__op-head
+                    h3 Пополнение
+                    h3 Укажите сумму пополнения
+                form.topup__op-form
+                    .op-form__item
+                        label.op-form__label(for="repln") 5000
+                            span.op-form__label-ic
+                        input.op-form__field(id="repln" name="repln" type="text")
+                    .op-form__btns
+                        button.op-form__btn 500
+                        button.op-form__btn 1000
+                        button.op-form__btn 2000
+                        button.op-form__btn 5000
+            .topup__switch
+                button.switch-btn
+            .topup__op.pay
+                .topup__op-head
+                    h3 Зачисление
+                    h3 Введите промокод
+                form.topup__op-form
+                    .op-form__item
+                        .op-form__item-cost 500 + 
+                        .op-form__item-disc 10%
+                        .op-form__item-total = 550
+                    .op-form__item
+                        input.op-form__field(id="pay" name="pay" type="text" placeholder="XZ837A5")
+                        button.op-form__app Применить
+                .topup__op-disc Войдите и получите купон на скидку 5%
+                .topup__op-btn-wrap
+                    button.topup__op-btn Оплатить
+            p.topup__expl.mob Пополняя баланс, Вы соглашаетесь с условиями предоставления услуг, политикой возврата и политикой обработки данных.

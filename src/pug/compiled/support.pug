@@ -1,0 +1,80 @@
+extends ./../layouts/main.pug
+
+block variables
+    - const title = "Поддержка";
+    - const currentPage = 'support.html';
+    - const page = 'support';
+    - const cardAdvertShow = true;
+block styles
+    link(rel="stylesheet", href="css/pages/support.min.css")
+block content
+    .wrapper
+        include ./../blocks/header.pug
+        main.main
+            .large-container
+                .main__wrap.pd-tb-50
+                    include ./../sections/sidenav.pug
+                    include ./../sections/support.pug
+        .popup.mini.lk
+            .popup__wrapper
+                .popup__close
+                    svg(width='11', height='12', viewBox='0 0 11 12', fill='none', xmlns='http://www.w3.org/2000/svg')
+                        path(d='M0.70025 0.799999H2.54025L5.46825 4.896L8.39625 0.799999H10.2683L6.47625 6.176L10.5723 12H8.68425L5.46825 7.536L2.26825 12H0.42825L4.50825 6.24L0.70025 0.799999Z', fill='#F4B000')
+                .popup__desc
+                    p Заказ выполняется, ожидайте, через 30 минут вы сможете написать нам и мы вам поможем, если что-то пошло не так
+                    //- p Совершайте покупки в нашем сервисе и получайте опыт. Каждый потраченный рубль приравнивается к одной единице опыта. С каждым уровнем Вам открывается доступ к новым рамкам и аватарам, постоянным накопительным скидкам, а так же  Вы поулчаете подрачные купоны.
+            .popup__overlay
+    script(src="https://cdn.jsdelivr.net/npm/emoji-mart@latest/dist/browser.js")
+    script.
+        // Элементы DOM
+        const pickerContainer = document.getElementById('emoji-picker');
+        const toggleButton = document.getElementById('show-picker');
+        const textArea = document.getElementById('chatFormText');
+
+        // Создаем picker
+        const picker = new EmojiMart.Picker({
+            onEmojiSelect: emoji => {
+                // Получаем текущую позицию курсора
+                const startPos = textArea.selectionStart;
+                const endPos = textArea.selectionEnd;
+
+                // Вставляем эмодзи в позицию курсора
+                const textBefore = textArea.value.substring(0, startPos);
+                const textAfter = textArea.value.substring(endPos);
+                textArea.value = textBefore + emoji.native + textAfter;
+
+                // Устанавливаем курсор после вставленного эмодзи
+                const cursorPosition = startPos + emoji.native.length;
+                textArea.setSelectionRange(cursorPosition, cursorPosition);
+
+                // Возвращаем фокус на `textarea`
+                textArea.focus();
+            },
+            title: 'Выберите эмодзи',
+        });
+
+        pickerContainer.appendChild(picker);
+
+        // Обработчик клика для показа/скрытия picker
+        toggleButton.addEventListener('click', () => {
+            pickerContainer.classList.toggle('active');
+        });
+
+        // Закрытие picker при клике вне его
+        document.addEventListener('click', (event) => {
+            if (!pickerContainer.contains(event.target) && event.target !== toggleButton) {
+                pickerContainer.classList.remove('active');
+            }
+        });
+        //faq
+        const openChat = document.querySelector('.chat-open');
+        const chat = document.querySelector('.support__chat');
+        openChat.addEventListener('click', function() {
+            if (chat.style.maxHeight) {
+                chat.style.maxHeight = null;
+                this.classList.remove('open');
+            } else {
+                chat.style.maxHeight = chat.scrollHeight + 'px';
+                this.classList.add('open');
+            }
+        });

@@ -1,0 +1,13 @@
+extends ./../layouts/main.pug
+
+block variables
+    - const title = "Подтверждение электронной почты";
+block content
+    .wrapper
+        include ./../blocks/header.pug
+        main.main
+            .large-container
+                .main__wrap
+                    include ./../sections/sidenav.pug
+                    .content
+                        include ./../blocks/confirm.pug

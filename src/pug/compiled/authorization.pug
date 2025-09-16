@@ -1,0 +1,48 @@
+extends ./../layouts/main.pug
+
+block variables
+    - const title = "Авторизация";
+block styles
+    link(rel="stylesheet", href="css/pages/authorization.min.css")
+block content
+    .wrapper
+        include ./../blocks/header.pug
+        main.main
+            .large-container
+                .main__wrap
+                    include ./../sections/sidenav.pug
+                    .content
+                        section.auth.login
+                            .container
+                                .auth__wrap
+                                    .auth__chars
+                                    .auth__title-wrap
+                                        h1.auth__title Введите данные для входа
+                                    form.auth__form(action="")
+                                        .auth__form-row
+                                            .auth__form-item
+                                                label(for="nik") Введите никнейм или email
+                                                input.auth__form-field(id="nik" type="text")
+                                            .auth__form-item
+                                                label(for="pass") Введите пароль
+                                                input.auth__form-field(id="pass" type="password")
+                                                .auth__form-hideShow
+                                                .auth__form-switch
+                                                    input.auth__form-checkbox(id="store" type="checkbox" name="store" checked)
+                                                    .auth__form-switch-custom
+                                                    label(for="store")
+                                                        span.no-save Не запоминать
+                                                        span.save Запомнить
+                                        button.auth__form-btn.btn-blick(type="submit")
+                                            .auth__form-btn-ic
+                                                img(src="@img/icons/enter.svg", alt="enter")
+                                            span Войти
+                                        .auth__form-actions
+                                            .auth__form-actions-item
+                                                a.auth__form-links(href="#") Не могу войти
+                                                a.auth__form-links.add(href="#") Забыли пароль?
+                                            .auth__form-actions-item
+                                                a.auth__form-links(href="#") Нет аккаунта?
+                                                a.auth__form-links.add(href="#") Регистрация
+                            
+    script(src="js/auth.js")

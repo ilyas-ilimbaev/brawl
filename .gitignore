@@ -1,0 +1,23 @@
+# Папки
+/node_modules/
+/dist/
+/gulp/
+# /src/
+/.tmp/
+/.cache/
+/.idea/
+/.vscode/
+/.codegpt/
+# Файлы
+.DS_Store
+*.log
+.env
+*.local
+gulpfile.js
+package-lock.json
+package.json
+
+# Автогенерируемые файлы
+.sass-cache/
+*.css.map
+*.js.map

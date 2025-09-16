@@ -1,0 +1,17 @@
+extends ../../layouts/main_admin.pug
+
+block variables
+    - const title = "Купоны";
+    - const currentPage = 'coupons.html';
+
+block styles
+    link(rel="stylesheet", href="../css/admin/admin.min.css")
+block content
+    .wrapper
+        include ../../blocks/header_admin.pug
+        main.main
+            .large-container
+                .main__wrap
+                    include ../../sections/sidenav-admin.pug
+                    .content
+                        include ../../dashboard/coupons.pug

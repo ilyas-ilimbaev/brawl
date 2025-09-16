@@ -1,0 +1,12 @@
+mixin cartItem(imageSrc, imageAlt, title, price, quantity)
+    .cart-list__item
+        .cart-list__item-imgs
+            img(src=imageSrc, alt=imageAlt)
+        .cart-list__item-info
+            h4= title
+            .cart-list__item-price= price
+            .quantity-selector
+                button.btn-min(type="button")
+                input.input-sum(type="text" value=quantity min="1")
+                button.btn-plus(type="button")
+            button.cart-list__item-del(type="button")

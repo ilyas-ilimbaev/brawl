@@ -1,0 +1,392 @@
+.auth {
+  padding-top: 150px;
+  padding-bottom: 217px;
+  overflow: hidden;
+}
+.auth.reg .auth__wrap {
+  position: relative;
+  margin: 0 auto;
+  max-width: 465px;
+}
+.auth.reg .auth__wrap::before {
+  top: -132px;
+  right: -163px;
+  width: 327px;
+  height: 327px;
+  background-image: url("../../img/elf-archer.png");
+}
+.auth.reg .auth__wrap::after {
+  left: -185px;
+  bottom: -13px;
+  width: 322px;
+  height: 322px;
+  background-image: url("../../img/military.png");
+  z-index: -2;
+}
+.auth.reg .auth__row {
+  padding: 87px 0 67px 0;
+  border-radius: 10px;
+  background-color: var(--color-green-blue);
+  box-shadow: 5px 10px 30px 10px var(--color-black-trc-30);
+}
+.auth.reg .auth__images {
+  position: absolute;
+  top: -150px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 251px;
+}
+.auth.reg .auth__form {
+  margin: 55px auto 0 auto;
+  max-width: 360px;
+}
+.auth.reg .auth__form-item {
+  margin-bottom: 27px;
+  border-bottom: 1px solid var(--color-white-trc-50);
+}
+.auth.reg .auth__form-item.border-bt-0 {
+  border-bottom: none;
+}
+.auth.reg .auth__form-btn {
+  padding: 20px 43px;
+  border-radius: 50px;
+}
+.auth.login .auth__wrap {
+  margin: 0 auto;
+  max-width: 724px;
+}
+.auth.login .auth__wrap::before {
+  bottom: -60px;
+  right: -246px;
+  width: 744px;
+  height: 591px;
+  background-image: url("../../img/characters/group-of-characters.png");
+  z-index: 4;
+}
+.auth.login .auth__title {
+  font-size: 24px;
+  line-height: 1;
+}
+.auth.login .auth__title-wrap {
+  margin-bottom: 23px;
+  padding: 18.5px 0;
+  width: 100%;
+  background-color: var(--color-white-trc-10);
+  border-radius: 20px;
+}
+.auth.login .auth__form-row {
+  margin-bottom: 20px;
+  padding: 43px 0 74px 0;
+  background-color: var(--color-green-blue);
+  border-radius: 20px;
+}
+.auth.login .auth__form-row .auth__form-item {
+  max-width: 536px;
+  margin: 0 auto;
+  border-radius: 20px;
+}
+.auth.login .auth__form-item {
+  text-align: center;
+  background-color: var(--color-purple-blue);
+}
+.auth.login .auth__form-item:not(:last-child) {
+  margin-bottom: 41px;
+}
+.auth.login .auth__form-item label:not([for=store]) {
+  width: 100%;
+  color: var(--color-white);
+  text-align: center;
+}
+.auth.login .auth__form-item.active label:not([for=store]) {
+  top: -24px;
+  font-size: 14px;
+}
+.auth.login .auth__form-field {
+  padding: 14px 0;
+  color: var(--color-white);
+  text-align: center;
+}
+.auth.login .auth__form-btn {
+  padding: 10px 0;
+  border-radius: 20px;
+}
+.auth__wrap {
+  position: relative;
+}
+.auth__wrap::before, .auth__wrap::after {
+  content: "";
+  position: absolute;
+  display: block;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.auth__title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-white);
+  text-align: center;
+}
+.auth__form {
+  width: 100%;
+}
+.auth__form-item {
+  position: relative;
+  z-index: 1;
+}
+.auth__form-item label:not(:is([for=store], [for=agreement])) {
+  position: absolute;
+  top: 14px;
+  left: 0px;
+  display: block;
+  color: rgb(114, 113, 110);
+  z-index: -1;
+}
+.auth__form-item label {
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+.auth__form-item p {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-white);
+}
+.auth__form-item.active label:not(:is([for=store], [for=agreement])) {
+  top: -12px;
+  left: 0px;
+  font-size: 14px;
+}
+.auth__form-item span.notify {
+  color: var(--color-melon-yellow-trc-50);
+}
+.auth__form-item.warn {
+  padding: 5px;
+  border-bottom: 1px solid transparent;
+  box-shadow: none;
+}
+.auth__form-item.warn.active {
+  animation: warn 5s ease infinite;
+}
+.auth__form-field {
+  padding: 14px;
+  padding-left: 0;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-white);
+}
+.auth__form-checkboxes {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.auth__form-checkboxes label {
+  color: var(--color-white);
+}
+.auth__form-checkboxes label a {
+  margin-left: 4px;
+  color: var(--color-melon-yellow);
+}
+.auth__form-checkbox {
+  position: absolute;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  cursor: pointer;
+}
+.auth__form-checkbox:checked + .auth__form-checkbox-custom::after {
+  opacity: 1;
+}
+.auth__form-checkbox-custom {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  border: 1px solid var(--color-white);
+  border-radius: 50%;
+}
+.auth__form-checkbox-custom::after {
+  content: "";
+  position: relative;
+  display: block;
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+  transition: all 0.3s ease-in-out;
+  background-color: var(--color-melon-yellow);
+  border-radius: 50%;
+  opacity: 0;
+}
+.auth__form-switch {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  width: 172px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease-in-out;
+  background-color: var(--color-distant-blue);
+  border-radius: 20px;
+  z-index: 5;
+}
+.auth__form-switch .auth__form-checkbox {
+  top: 0;
+  left: 0;
+  z-index: 3;
+}
+.auth__form-switch .auth__form-checkbox:checked + .auth__form-switch-custom {
+  left: 100%;
+  transform: translateX(-100%);
+  background-image: url("../../img/icons/check_alt.svg");
+  background-color: var(--color-green);
+}
+.auth__form-switch .auth__form-checkbox:checked + .auth__form-switch-custom + label .no-save {
+  display: none;
+}
+.auth__form-switch .auth__form-checkbox:checked + .auth__form-switch-custom + label .save {
+  display: block;
+}
+.auth__form-switch-custom {
+  position: absolute;
+  left: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-image: url("../../img/icons/close_alt.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 20px;
+  background-color: var(--color-fluorescent-red);
+  transition: all 0.3s ease-in-out;
+  z-index: 2;
+}
+.auth__form-switch label {
+  position: absolute;
+  left: 33px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--color-white-trc-50);
+  z-index: 1;
+}
+.auth__form-switch label span {
+  position: absolute;
+}
+.auth__form-switch label .save {
+  display: none;
+}
+.auth__form-hideShow {
+  position: absolute;
+  display: block;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 43px;
+  width: 20px;
+  height: 20px;
+  background-image: url("../../img/icons/hide_pas.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  cursor: pointer;
+}
+.auth__form-hideShow.show {
+  background-image: url("../../img/icons/show_pas.svg");
+}
+.auth__form-btn {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-white);
+  background-color: var(--color-melon-yellow);
+  overflow: hidden;
+}
+.auth__form-btn-ic {
+  width: 20px;
+  height: 20px;
+}
+.auth__form-links {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-white);
+}
+.auth__form-links.add {
+  color: var(--color-melon-yellow);
+  border-bottom: 1px solid var(--color-melon-yellow);
+}
+.auth__form-actions {
+  margin-top: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.auth__form-actions-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.auth__form-actions-item:first-child {
+  padding-right: 30px;
+}
+.auth__form-actions-item:first-child::after {
+  content: "";
+  position: absolute;
+  display: block;
+  right: 0;
+  width: 2px;
+  height: 100%;
+  background-color: var(--color-white);
+  border-radius: 2px;
+}
+.auth__form-actions-item:last-child {
+  padding-left: 30px;
+}
+
+@keyframes warnShow {
+  0% {
+    border: 1px solid transparent;
+    box-shadow: none;
+  }
+  100% {
+    border: 1px solid var(--color-melon-yellow-trc-50);
+    box-shadow: 0 0 5px 0 var(--color-melon-yellow-trc-50);
+  }
+}
+@keyframes warn {
+  0% {
+    border: 1px solid transparent;
+    box-shadow: none;
+  }
+  25% {
+    border: 1px solid tomato;
+    box-shadow: 0 0 5px 0 var(--color-melon-yellow-trc-50);
+  }
+  50% {
+    border: 1px solid transparent;
+    box-shadow: none;
+  }
+  75% {
+    border: 1px solid tomato;
+    box-shadow: 0 0 5px 0 var(--color-melon-yellow-trc-50);
+  }
+  100% {
+    border: 1px solid transparent;
+    box-shadow: none;
+  }
+}

@@ -1,0 +1,351 @@
+.profile
+    .profile__panel
+        .profile__info
+            .profile__info-item
+                .profile__avatar.skin
+                    img(src="@img/users/mamkina-kiberkotleta.jpg", alt="Мамкина Киберкотлетка")
+                    .profile__user-level 11 
+                    .profile__avatar-skin
+                        img(src="@img/users/user-lvl-11.png", alt="premium")
+                .profile__userdata
+                    .userdata-badge.prem Premium
+                    h4.userdata-nickname Мамкина Киберкотлетка
+                    .userdata-items
+                        h3.userdata-name Виталька
+                        .userdata-locate
+                            .userdata-locate__ic
+                                img(src="@img/users/country/russians.png", alt="Россия")
+                            a.userdata-locate__info(href="#")
+                                span.country Россия
+                                span ,
+                                span.city Москва
+                    a.userdata-more(href="#") Информация о себе
+                a.profile__info-btn(href="")
+                    .profile__info-btn-ic
+                        img(src="@img/icons/exit.svg", alt="exit")
+                    span Выйти
+            .profile__info-item
+                a.profile__edit.profile__rounded-item(href="#") Редактировать профиль
+                .profile__balance
+                    .balance
+                        .balance-wrap
+                            .balance-amount.profile__rounded-item
+                                span 0.00
+                                .balance-amount__ic
+                                    img(src="@img/icons/ruble.svg", alt="ruble")
+                            p Баланс
+                        button.balance-btn
+        .profile__level
+            .level
+                .level-item
+                    .level-info
+                        h4.level-info__title Уровень
+                        .level-info__amount
+                            span 11
+                    .level__exp
+                        .exp-badges
+                            .exp-badges__item
+                                img.exp-badges__badge(src="@img/users/badge.svg", alt="badge")
+                                span -5%
+                            .exp-badges__ic
+                            .exp-badges__item
+                                img.exp-badges__status(src="@img/users/crown_prem.svg", alt="premium status")
+                                img.exp-badges__badge(src="@img/users/badge_prem.svg", alt="badge premium")
+                                span -5%
+                        p
+                            span.exp-amount 11,034
+                                |&nbspед. опыта
+                .level-progress
+                    .exp-amount__stand
+                        span.stand-count 466
+                        p &nbspед. опыта до&nbsp
+                        span.stand-level 12-го уровня
+                    .level-progress__bar
+                        input.bar-range(value="11034", max="100" type="hidden")
+                        .bar-range__track
+                        .bar-range__track-fill
+                a.level-faq(href="#")
+                    span Как получать опыт и повышать уровень?
+            .level-rewards
+                h4 Награды следующего уровня
+                .level-rewards__row
+                    .level-rewards__items
+                        .level-rewards__item
+                            img.level-rewards__img(src="@img/users/user-lvl-12.png", alt="Новая рамка")
+                            span Новая рамка
+                        .level-rewards__item
+                            img.level-rewards__img.reward-img__rounded(src="@img/users/avatar_new.png", alt="Новый аватар")
+                            span Новый аватар
+                        .level-rewards__item
+                            img.level-rewards__img(src="@img/users/coupon_new.png", alt="купон")
+                            span + купон
+                    .level-rewards__avatar
+                        img(src="@img/users/player.png", alt="player")
+    .profile__dashboard
+        .profile__usrpnl
+            ul.usrpnl
+                li.usrpnl__item
+                    a.usrpnl__item-link(href="")
+                        .usrpnl__item-icon
+                            img(src="@img/icons/purchases.svg", alt="purchases")
+                        span Мои покупки
+                li.usrpnl__item
+                    a.usrpnl__item-link(href="")
+                        .usrpnl__item-icon
+                            img(src="@img/icons/purchases.svg", alt="purchases")
+                        span Мои купоны
+                li.usrpnl__item
+                    a.usrpnl__item-link(href="")
+                        .usrpnl__item-icon
+                            img(src="@img/icons/purchases.svg", alt="purchases")
+                        span Баланс
+                li.usrpnl__item.inv
+                    .usrpnl__item-inv
+                        .usrpnl__item-inv-img
+                            img(src="@img/icons/magic-assistant-vat.png", alt="invite")
+                        .usrpnl__item-inv-info
+                            h3 Пригласи друга
+                            .usrpnl__item-inv-desc
+                                p Отправь свою регистрационную ссылку другу или знакомому, и получай отчисления в 1% на свой баланс со всех покупок! Накопленный баланс можно тратить на любые покупки.
+                            button.usrpnl__item-inv-btn(data-copy="https://brawl.games/inv/383888") https://brawl.games/inv/383888
+                li.usrpnl__item
+                    a.usrpnl__item-link(href="")
+                        .usrpnl__item-icon
+                            img(src="@img/icons/purchases.svg", alt="purchases")
+                        span Мои рефералы
+                li.usrpnl__item
+                    a.usrpnl__item-link(href="")
+                        .usrpnl__item-icon
+                            img(src="@img/icons/exit.svg", alt="exit")
+                        span Выйти
+        .profile__usrcontent
+            .profile__invite
+                .usrpnl__item-inv
+                    .usrpnl__item-inv-img
+                        img(src="@img/icons/magic-assistant-vat.png", alt="invite")
+                    .usrpnl__item-inv-info
+                        h3 Пригласи друга
+                        .usrpnl__item-inv-desc
+                            p Отправь свою регистрационную ссылку другу или знакомому, и получай отчисления в 1% на свой баланс со всех покупок! Накопленный баланс можно тратить на любые покупки.
+                        button.usrpnl__item-inv-btn(data-copy="https://brawl.games/inv/383888") https://brawl.games/inv/383888
+            a.usrcontent__link.active(href="#")
+                .usrcontent__link-icon
+                    img(src="@img/icons/referrals.svg", alt="Мои рефералы")
+                .usrcontent__link-pseudoicon
+                span Мои рефералы
+            .profile__referals
+                .referals-swiper.swiper
+                    .swiper-wrapper
+                        .swiper-slide.referals-cards
+                            .referals-card
+                                .referals-card__avatar
+                                    img(src="@img/users/player.png", alt="Нагибатор_007")
+                                    .referals-card__skin
+                                        img(src="@img/users/user-lvl-12.png", alt="")
+                                    .referals-card__level 11
+                                .referals-card__name
+                                    .referals-card__stat
+                                        img(src="@img/users/prem-level-badge.svg", alt="premium")
+                                    h4 Нагибатор_007
+                                .referals-card__trns
+                                    .referals-card__total.spent
+                                        span.total-txt Потратил:
+                                        span.total-sum 38 371
+                                    .referals-card__total.accrued
+                                        span.total-txt Начислено:
+                                        span.total-sum 383,71
+                            .referals-card
+                                .referals-card__avatar
+                                    img(src="@img/users/player.png", alt="Нагибатор_007")
+                                    .referals-card__skin
+                                        img(src="@img/users/user-lvl-12.png", alt="")
+                                    .referals-card__level 11
+                                .referals-card__name
+                                    .referals-card__stat
+                                        img(src="@img/users/prem-level-badge.svg", alt="premium")
+                                    h4 Нагибатор_007
+                                .referals-card__trns
+                                    .referals-card__total.spent
+                                        span.total-txt Потратил:
+                                        span.total-sum 38 371
+                                    .referals-card__total.accrued
+                                        span.total-txt Начислено:
+                                        span.total-sum 383,71
+                    .swiper-scrollbar    
+            .profile__transaction
+                .swiper
+                    table.transaction.swiper-wrapper
+                        tbody.swiper-slide
+                            tr(data-trns="subscription")
+                                td
+                                    .transaction__item
+                                        .transaction__type.onl-subs
+                                            img(src="@img/icons/online-subscription.png", alt="Интернет подписка")
+                                            h4 Интернет подписка
+                                            .transaction__price
+                                                span 428
+                                td
+                                    .transaction__items
+                                        .transaction__item
+                                            p Начислено&nbsp
+                                                span 426
+                                                |&nbspед. опыта
+                                        .transaction__item
+                                            .transaction__item-info
+                                                p Дата транзакции:
+                                                span.transaction__date
+                                                    span.transaction__date-date 09.09.2024
+                                                    span.transaction__date-time 01:44
+                                td
+                                    .transaction__item.trns-status
+                                        p Статус заказа:
+                                        .transaction__btns
+                                            button.transaction__btn.trns__btn--success Выполнен
+                            tr(data-trns="subscription")
+                                td
+                                    .transaction__item
+                                        .transaction__type.onl-subs
+                                            img(src="@img/icons/online-subscription.png", alt="Интернет подпискаv")
+                                            h4 Интернет подписка
+                                            .transaction__price
+                                                span 428
+                                td
+                                    .transaction__items
+                                        .transaction__item
+                                            p Начислено&nbsp
+                                                span 426
+                                                |&nbspед. опыта
+                                        .transaction__item
+                                            .transaction__item-info
+                                                p Дата транзакции:
+                                                span.transaction__date
+                                                    span.transaction__date-date 09.09.2024
+                                                    span.transaction__date-time 01:44
+                                td
+                                    .transaction__item.trns-status
+                                        .transaction__item-dif
+                                            .transaction__status
+                                                p Статус заказа:
+                                                .transaction__btns
+                                                    button.transaction__btn.trns__btn--cancel Отменен
+                                            button.transaction__btn-msgs
+                            tr(data-trns="subscription")
+                                td
+                                    .transaction__item
+                                        .transaction__type.onl-subs
+                                            img(src="@img/icons/online-subscription.png", alt="Интернет подписка")
+                                            h4 Интернет подписка
+                                            .transaction__price
+                                                span 428
+                                td
+                                    .transaction__items
+                                        .transaction__item
+                                            p Будет начислено:&nbsp
+                                                span 426
+                                                |&nbspед. опыта
+                                        .transaction__item
+                                            .transaction__item-info
+                                                p Дата транзакции:
+                                                span.transaction__date
+                                                    span.transaction__date-date 09.09.2024
+                                                    span.transaction__date-time 01:44
+                                td
+                                    .transaction__item.trns-status
+                                        .transaction__item-dif
+                                            .transaction__status
+                                                p Статус заказа:
+                                                    .transaction__btns
+                                                        button.transaction__btn.trns__btn--processing В обработке
+                                            button.transaction__btn-msgs
+                            tr(data-trns="discount")
+                                td
+                                    .transaction__item
+                                        .transaction__type.sale
+                                            img(src="@img/icons/coupon-prcnt-10.svg" alt="Купон на скидку -10% на следующую покупку")
+                                            h4 Купон на скидку -10% на следующую покупку
+                                td
+                                    .transaction__items
+                                        .transaction__item
+                                            p Промокод: XZ837A5
+                                        .transaction__item
+                                            .transaction__item-info
+                                                p Действителен до:
+                                                span.transaction__date
+                                                    span.transaction__date-date 15.09.2024
+                                                    span.transaction__date-time 00:00
+                                td
+                                    .transaction__item
+                                        .transaction__btns
+                                            button.transaction__btn.trns__btn--apply Применить
+                                            button.transaction__btn.trns__btn--give Подарить
+                            tr(data-trns="replenishment")
+                                td
+                                    .transaction__item
+                                        button.transaction__adjust.trns__btn--add
+                                        p 8237
+                                td
+                                    .transaction__item
+                                        p Пополнение с карты
+                                td
+                                    .transaction__item
+                                        .transaction__item-info
+                                            span.transaction__date
+                                                span.transaction__date-date 15.09.2024
+                                                span.transaction__date-time 00:00
+                                td
+                                    .transaction__item.trns-status
+                                        p Статус:
+                                        .transaction__btns
+                                            button.transaction__btn.trns__btn--apply Выполнено
+                                            button.transaction__btn.trns__btn--refund Вернуть средства
+                            tr(data-trns="purchase")
+                                td
+                                    .transaction__item
+                                        button.transaction__adjust.trns__btn--subtract
+                                        p 8237
+                                td
+                                    .transaction__item.gap-5.al-fl-start.trns__product
+                                        p Покупка:&nbsp
+                                        a.transaction__link(href="#") Благословение полой луны, 6480+1600 Кристаллов
+                                td
+                                    .transaction__item.trns-status
+                                        .transaction__item-info
+                                            p Дата транзакции:
+                                            span.transaction__date
+                                                span.transaction__date-date 15.09.2024
+                                                span.transaction__date-time 00:00
+                                td
+                                    .transaction__item.trns-status
+                                        p Статус:
+                                        .transaction__btns
+                                            button.transaction__btn.trns__btn--apply Выполнено
+                            tr(data-trns="purchase")
+                                td
+                                    .transaction__item
+                                        button.transaction__adjust.trns__btn--subtract
+                                        p 8237
+                                td
+                                    .transaction__item.gap-5.al-fl-start.trns__product
+                                        p Покупка:&nbsp
+                                        a.transaction__link(href="#") Благословение полой луны, 6480+1600 Кристаллов
+                                td
+                                    .transaction__item.trns-status
+                                        .transaction__item-info
+                                            p Дата транзакции:
+                                            span.transaction__date
+                                                span.transaction__date-date 15.09.2024
+                                                span.transaction__date-time 00:00
+                                td
+                                    .transaction__item.trns-status
+                                        p Статус:
+                                        .transaction__btns
+                                            button.transaction__btn.trns__btn--apply Выполнено
+                    .swiper-scrollbar
+            button.usrcontent__btn.active
+                .usrcontent__btn-icon
+                span Скрыть
+            a.usrcontent__link.active(href="#")
+                .usrcontent__link-icon
+                    img(src="@img/icons/exit.svg", alt="Выйти")
+                span Выйти
+                //меняется на Развернуть при клике

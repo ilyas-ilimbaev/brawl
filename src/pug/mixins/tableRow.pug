@@ -1,0 +1,35 @@
+mixin tableBodyRow(data)
+    tr
+        td
+            .admpnl-table__item
+                button.btn-tbl-tb.id-prods= `# ${data.id}`
+            button.admpnl-move
+        td
+            .admpnl-table__item
+                span.f-12-500= data.dateTime
+        td
+            .admpnl-table__item
+                span.f-12-500= data.user
+        td
+            .admpnl-table__item
+                span.f-12-500= data.amount
+        td
+            .admpnl-table__item
+                span.f-12-500= data.paymentMethod
+        td
+            .admpnl-table__item
+                button.btn-tbl-tb.btn-status(class=data.statusClass)= data.status
+        td
+            .admpnl-table__item
+                span.f-12-500= data.category
+        td
+            .admpnl-table__item
+                .sliderWrapp.tableWrappList
+                    .swiper.mySwiper
+                        .swiper-wrapper
+                            each product in data.products
+                                .swiper-slide.admpnl-table__tableProds
+                                    .tableProds-img
+                                        img(src=product.img, alt=product.alt)
+                                    .tableProds-name= product.name
+                    .swiper-scrollbar

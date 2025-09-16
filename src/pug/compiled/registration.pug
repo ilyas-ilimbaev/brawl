@@ -1,0 +1,42 @@
+extends ./../layouts/main.pug
+
+block variables
+    - const title = "Регистрация";
+block styles
+    link(rel="stylesheet", href="css/pages/authorization.min.css")
+    
+block content
+    .wrapper
+        include ./../blocks/header.pug
+        section.auth.reg
+            .container
+                .auth__wrap
+                    .auth__row
+                        .auth__images
+                            img(src="@img/logo-full.svg", alt="logo site")
+                        h1.auth__title Введите данные
+                            br
+                            |для регистрации
+                        form.auth__form(action="")
+                            .auth__form-item
+                                label(for="nik") Введите Ваш никнейм
+                                input.auth__form-field(id="nik" type="text")
+                            .auth__form-item
+                                label(for="email") Введите Ваш email
+                                input.auth__form-field(id="email" type="email")
+                            .auth__form-item
+                                label(for="tel") Введите номер телефона
+                                input.auth__form-field(id="tel" type="tel")
+                            .auth__form-item
+                                label(for="pass") Придумайте пароль для входа
+                                input.auth__form-field(id="pass" type="password")
+                            .auth__form-item.warn.border-bt-0
+                                p *Администрация сайта обязуется не использовать предоставленный Вами номер телефона для рекламных звонков и рассылок. Он необходим лишь для восстановления доступа к аккаунту в случае утери данных для входа.
+                            .auth__form-item.border-bt-0
+                                .auth__form-checkboxes
+                                    input.auth__form-checkbox(id="agreement" type="checkbox" name="agreement" checked)
+                                    .auth__form-checkbox-custom
+                                    label(for="agreement") Я принимаю
+                                        a(href="#") Политику конфиденциальности
+                            button.auth__form-btn.btn-blick(type="submit") Зарегистрироваться
+    script(src="js/auth.js")

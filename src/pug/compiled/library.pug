@@ -1,0 +1,28 @@
+extends ./../layouts/main.pug
+
+block variables
+    - const title = "Библиотека";
+    - const currentPage = 'library.html';
+block styles
+    link(rel="stylesheet", href="css/pages/library.min.css")
+block content
+    .wrapper
+        include ./../blocks/header.pug
+        main.main
+            .large-container
+                .main__wrap
+                    include ./../sections/sidenav.pug
+                    include ./../sections/library.pug
+    script.
+        const libraryNav = new Swiper(".library__nav.swiper", {
+            direction: "horizontal",
+            spaceBetween: 15,
+            watchOverflow: false,
+            slidesPerView: "auto",
+            keyboard: true,
+            scrollbar: {
+                el: ".library__header .swiper-scrollbar",
+                hide: false,
+                //   draggable: true,
+            },
+        });

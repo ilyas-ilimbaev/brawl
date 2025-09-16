@@ -1,0 +1,6 @@
+mixin libraryCard(imgSrc, title)
+    a.library__card(href="#")
+        .library__card-img
+            img(src=imgSrc, alt=`${title} Image`)
+        .library__card-desc
+            h3= title

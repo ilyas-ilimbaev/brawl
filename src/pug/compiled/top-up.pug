@@ -1,0 +1,18 @@
+extends ./../layouts/main.pug
+
+block variables
+    - const title = "Подтверждение электронной почты";
+    - const currentPage = 'top-up.html';
+    - const page = 'topup';
+    - const cardAdvertShow = true;
+block styles
+    link(rel="stylesheet", href="css/pages/topup.min.css")
+block content
+    .wrapper
+        include ./../blocks/header.pug
+        main.main
+            .large-container
+                .main__wrap.pd-tb-50
+                    include ./../sections/sidenav.pug
+                    .content
+                        include ./../blocks/top-up.pug

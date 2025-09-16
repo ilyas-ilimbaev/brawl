@@ -1,0 +1,37 @@
+header.header
+    .container
+        .header__wrap
+            .header__left.w-auto
+                .header__logo
+                    a.logo-link(href="index.html")
+                        img(src="@imgAdmin/logo.svg", alt="Brawl Games")
+            .header__center
+                .admpnl__title
+                    if currentPage === 'statistics.html'
+                        | Статистика
+                    else if currentPage === 'revadm.html'
+                        | Отзывы
+                    else if currentPage === 'users.html'
+                        | Пользователи
+                    else if currentPage === 'kassa.html'
+                        | Касса
+                    else if currentPage === 'products.html'
+                        | Продукты
+                    else if currentPage === 'coupon.html'
+                        | Продукты
+                    else if currentPage === 'support.html'
+                        | Продукты
+                    else if currentPage === 'customization.html'
+                        | Продукты
+                    else if currentPage === 'reviews.html'
+                        | Продукты
+                    else if currentPage === 'support.html'
+                        | Продукты
+                    else
+                        | Заголовок по умолчанию
+            .header__navbar
+                .navbar-profile
+                    .navbar-profile__pic
+                        img(src="@imgAdmin/users/mamkina-kiberkotleta.jpg", alt="user")
+                    a.navbar-profile__name(href="#") Мамкина Киберкотлетка
+                        span.arrow-dwn

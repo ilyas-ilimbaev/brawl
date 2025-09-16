@@ -1,0 +1,7 @@
+mixin libraryCategory(letter, items)
+    article.library__item.letter
+        .library__item-header
+            h2= letter
+        .library__cards
+            each item in items
+                +libraryCard(item.img, item.title)

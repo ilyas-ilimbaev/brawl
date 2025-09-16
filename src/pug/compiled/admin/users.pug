@@ -1,0 +1,210 @@
+extends ../../layouts/main_admin.pug
+
+block variables
+    - const title = "Пользователи";
+    - const currentPage = 'users.html';
+    - const showGamesHeader = true;
+block styles
+    link(rel="stylesheet", href="../css/admin/admin.min.css")
+block content
+    .wrapper
+        include ../../blocks/header_admin.pug
+        main.main
+            .large-container
+                .main__wrap
+                    include ../../sections/sidenav-admin.pug
+                    .content
+                        include ../../dashboard/users.pug
+                        .modal.modal-pin-rt.modal-users
+                            .modal-wrapp.fill.br-10
+                                .modal-close
+                                .modal-content
+                                    h3.modal-title.br-20.fill-pblue.mb-15 Информация о пользователе
+                                    .pd-6-24.br-20
+                                        .admpnl-users.d-flex-st.gap-10
+                                            .admpnl-users__item.d-flex-st.gap-10
+                                                .admpnl-users__img.wh-90.d-flex-st.justify-center
+                                                    img.wh-50.br-circle(src="@imgAdmin/users/mamkina-kiberkotleta.jpg", alt="mamkina-kiberkotleta")
+                                                    .admpnl-users__skin
+                                                        img(src="@imgAdmin/users/user-lvl-11.png", alt="lvl 11")
+                                                    span.f-12-500 11
+                                                .admpnl-users__data
+                                                    .d-flex-st.gap-10.mb-5
+                                                        .item-icon.br-30.d-flex-st.justify-center
+                                                            img.wh-14_5(src="@imgAdmin/icons/crown.svg", alt="icon")
+                                                        .item-status.br-30
+                                                            span.f-12-500 online
+                                                        .item-level.f-12-500.d-flex-st.justify-center 11
+                                                    h3.f-14-500.mb-5 Мамкина Киберкотлетка
+                                                    .d-flex-st.gap-5
+                                                        h4.f-14-500 Виталька
+                                                        .d-flex-st.gap-5
+                                                            .item-img.wh-20
+                                                                img(src="@imgAdmin/users/country/russians.png", alt="country russia")
+                                                            span.f-14-500 Россия, Москва
+                                            .admpnl-users__item.d-flex.gap-17
+                                                .item-group
+                                                    .item-fill-br.txt-nowrap.f-12-500.pd-3-25.mb-8 Дата регистрации
+                                                    .item.f-14-500.txt-center 01.09.2024, 00:53
+                                    
+                                    .d-flex.gap-5.mt-15
+                                        span.fill-yl.txt-nowrap.f-12-500.pd-3-25.br-10 Баланс пользователя
+                                        .fill-pblue.txt-nowrap.f-12-500.pd-3-25.br-10
+                                            .d-flex.gap-5
+                                                span 0.00
+                                                svg.wh-14_5(width='8', height='8', viewBox='0 0 8 8', fill='none', xmlns='http://www.w3.org/2000/svg', xmlns:xlink='http://www.w3.org/1999/xlink')
+                                                    mask#mask0_346_1237(style='mask-type:alpha', maskUnits='userSpaceOnUse', x='0', y='0', width='8', height='8')
+                                                        rect(width='8', height='8', fill='url(#pattern0_346_1237)')
+                                                    g(mask='url(#mask0_346_1237)')
+                                                        rect(width='8', height='8', fill='white')
+                                                    defs
+                                                        pattern#pattern0_346_1237(patternContentUnits='objectBoundingBox', width='1', height='1')
+                                                            use(xlink:href='#image0_346_1237', transform='scale(0.01)')
+                                                        image#image0_346_1237(width='100', height='100', xlink:href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAAE6UlEQVR4nO2dS4xURRSGPx/jMCw0Ipj4ANwoGjdGNhIf0QQ1Kgoahp0LNxBA1KDo2p0mQlAkBp8JOyeRiMYFYlzga2GiIIoxPBQH0URomYXPOHNMTc5EQujbM809VXVu15f8m5npO7fq766qe+qcaigUCoVCoVAoFAqFQqFQmCoXA3cCjwCbgQ+Ar4CDQAv4W9XSn4Xf7dS/XQPcAcwq3d4904HFwPPauWOAnKHCNfYAG4H7gIFiUDVnAzcBW4CRGgzopPA/tgL3AucUc/5nGrAKOBTBhHYKw9xKoL/Xh6UngKMJjZBTFO5lrd5bTxGGie8zMEDaaBhYSg9wBfBuBh0uk9R2YA4NZYkuS8WZRoBlNIh+Xb6Kc21pwqR/EfBZBp0pNeljYAZOuVQf6qRh2gfMxhlXAz9m0HlipMPAPJxwGfBDBp0mxjoCzMXBnLEvg86SSPom5zmlv2ETuExSn+S6+noxg86RRArL+qxYmkGnSGI9QEbhkBMZdIgk1m+5TPLvZNAZkoneziE+lboTJDOFSHYSpvfI84ZMUYdSbQ+vy6Dxkqkei21GWHf/lEHDJVMd1a3paKyK2LjBLvUQ8BTwEvBdAlNWxMwOiZmQUBdXAq8C/0S67wPAWUTgtsjvtLq5JmK87RYi8LpzQwLnAx9GuPdXMGYgwVO5FRcC+yPsx5sugRdHNkMsGwMsiHD/91g2IEWyQtWbo3Ua/aJbx2G4uJHOvGd8/+sxJMUeeTsGJ/n6zR1WO3cZ3/+XGJYEjDk0RIAnK64Txvg/De9/FJhp4Md4fYY4NaQF9FVc6yPjNtxu4Md4sYxXQ0Qn8Ha8adyGhw38GB+LPRsyWHGtTcZtCNevnZ3ODVlSca2Xjduww8AP9jo35NqKa203bkMopaudVPUcdRjybYelr/WbLQRja+eYU0P+1SrcqkxL6+X8rwZ+jJcdezPkZ624rWJlhDb8RQ8YcgMwdBq9ATyrk3injMI+Lfh0aUhuQ1YdrInUBpMhK1WGiRXXA39EaoPJpL7XOCI62EYWXBe5HHuPtwdDq44/lbD0fRD4PfKnfIe37HZrQ/qARcDnkY2Y0AveJsBuhqzLK16zTAN6TwNvRTo7pUqrLQzxHH6XxFpoYcgsxxtUklCjWupngsctXEmsLzBko5NJfSgDIyb0HIaEuFAxhCn1wd0eE+Wa+gk5EaNW5DWDG/+0TaBwqIvg4pCedyUZKOxEmnNr5EZ5ntRvJlI5QoyQtTg3ZH+scoRYmzri3JDlNLSkzaMhwymO23i8GEI7Q0JSYZKy6BiZKN4+IQdiF3zGzBwXhzKtB5kM1klm4kjbyIA5evCK9LhaOZ3FuChRaF4yUWj7/WRGE87mlS61gQzp1+PupMe0CziPTLkA2J1BJ0kkfZ3zIZi9dkzssKeD+ufpYcPSUB0GrsIZl2jGnjTwrN7ZOGVGwyb6XXokh2vOBZ5x/pwypsv6bFdT3TBxFIY400jE3OPozHUW+9rmeb6Yaqgl5dfkSQcdzCFqG5sBPb3zSAYGyEnPFo+m3M/IJeSyQjd2JGFCwvKmTdp1MF9XM8ciJbFt1cz0aNkhXpmmY/gGPW9qtAYDRjXxeb2md/b0sHSmzNQjjlbrQS7vaxAzTL7HT/r67uP6s91aRrZJX7PQsiSgUCgUCoVCoVAoFAqFAg3lP4erT31LpyoSAAAAAElFTkSuQmCC')
+                                        button.fill-green.txt-nowrap.f-12-500.pd-3-25.br-10 Пополнить +
+                                    .modal-tabs.mt-20
+                                        .modal-tabs__control.d-flex.gap-10.mb-15
+                                            button.modal-tabs__control-tab.f-12-500(type="button") Покупки
+                                            button.modal-tabs__control-tab.f-12-500(type="button") Пополнения
+                                            button.modal-tabs__control-tab.f-12-500(type="button") Активные купоны
+                                        .modal-tabs__list.swiper.mySwiper
+                                            .swiper-wrapper
+                                                .swiper-slide.modal-tabs__item.d-flex.gap-10.fill-pblue.br-10
+                                                    .modal-tabs__item-img
+                                                        img(src="@imgAdmin/icons/online-subscription.png", alt="online subscription")
+                                                    .modal-tabs__item-center.d-flex.gap-10.align-items-center 
+                                                        h4.f-12-500 Интернет подписка
+                                                        .modal-tabs__item-price.f-14-500
+                                                            .d-flex.gap-5.align-items-center
+                                                                span 428
+                                                                svg.wh-20(width='8', height='8', viewBox='0 0 8 8', fill='none', xmlns='http://www.w3.org/2000/svg', xmlns:xlink='http://www.w3.org/1999/xlink')
+                                                                    mask#mask0_346_1237(style='mask-type:alpha', maskUnits='userSpaceOnUse', x='0', y='0', width='8', height='8')
+                                                                        rect(width='8', height='8', fill='url(#pattern0_346_1237)')
+                                                                    g(mask='url(#mask0_346_1237)')
+                                                                        rect(width='8', height='8', fill='white')
+                                                                    defs
+                                                                        pattern#pattern0_346_1237(patternContentUnits='objectBoundingBox', width='1', height='1')
+                                                                            use(xlink:href='#image0_346_1237', transform='scale(0.01)')
+                                                                        image#image0_346_1237(width='100', height='100', xlink:href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAAE6UlEQVR4nO2dS4xURRSGPx/jMCw0Ipj4ANwoGjdGNhIf0QQ1Kgoahp0LNxBA1KDo2p0mQlAkBp8JOyeRiMYFYlzga2GiIIoxPBQH0URomYXPOHNMTc5EQujbM809VXVu15f8m5npO7fq766qe+qcaigUCoVCoVAoFAqFQqFQmCoXA3cCjwCbgQ+Ar4CDQAv4W9XSn4Xf7dS/XQPcAcwq3d4904HFwPPauWOAnKHCNfYAG4H7gIFiUDVnAzcBW4CRGgzopPA/tgL3AucUc/5nGrAKOBTBhHYKw9xKoL/Xh6UngKMJjZBTFO5lrd5bTxGGie8zMEDaaBhYSg9wBfBuBh0uk9R2YA4NZYkuS8WZRoBlNIh+Xb6Kc21pwqR/EfBZBp0pNeljYAZOuVQf6qRh2gfMxhlXAz9m0HlipMPAPJxwGfBDBp0mxjoCzMXBnLEvg86SSPom5zmlv2ETuExSn+S6+noxg86RRArL+qxYmkGnSGI9QEbhkBMZdIgk1m+5TPLvZNAZkoneziE+lboTJDOFSHYSpvfI84ZMUYdSbQ+vy6Dxkqkei21GWHf/lEHDJVMd1a3paKyK2LjBLvUQ8BTwEvBdAlNWxMwOiZmQUBdXAq8C/0S67wPAWUTgtsjvtLq5JmK87RYi8LpzQwLnAx9GuPdXMGYgwVO5FRcC+yPsx5sugRdHNkMsGwMsiHD/91g2IEWyQtWbo3Ua/aJbx2G4uJHOvGd8/+sxJMUeeTsGJ/n6zR1WO3cZ3/+XGJYEjDk0RIAnK64Txvg/De9/FJhp4Md4fYY4NaQF9FVc6yPjNtxu4Md4sYxXQ0Qn8Ha8adyGhw38GB+LPRsyWHGtTcZtCNevnZ3ODVlSca2Xjduww8AP9jo35NqKa203bkMopaudVPUcdRjybYelr/WbLQRja+eYU0P+1SrcqkxL6+X8rwZ+jJcdezPkZ624rWJlhDb8RQ8YcgMwdBq9ATyrk3injMI+Lfh0aUhuQ1YdrInUBpMhK1WGiRXXA39EaoPJpL7XOCI62EYWXBe5HHuPtwdDq44/lbD0fRD4PfKnfIe37HZrQ/qARcDnkY2Y0AveJsBuhqzLK16zTAN6TwNvRTo7pUqrLQzxHH6XxFpoYcgsxxtUklCjWupngsctXEmsLzBko5NJfSgDIyb0HIaEuFAxhCn1wd0eE+Wa+gk5EaNW5DWDG/+0TaBwqIvg4pCedyUZKOxEmnNr5EZ5ntRvJlI5QoyQtTg3ZH+scoRYmzri3JDlNLSkzaMhwymO23i8GEI7Q0JSYZKy6BiZKN4+IQdiF3zGzBwXhzKtB5kM1klm4kjbyIA5evCK9LhaOZ3FuChRaF4yUWj7/WRGE87mlS61gQzp1+PupMe0CziPTLkA2J1BJ0kkfZ3zIZi9dkzssKeD+ufpYcPSUB0GrsIZl2jGnjTwrN7ZOGVGwyb6XXokh2vOBZ5x/pwypsv6bFdT3TBxFIY400jE3OPozHUW+9rmeb6Yaqgl5dfkSQcdzCFqG5sBPb3zSAYGyEnPFo+m3M/IJeSyQjd2JGFCwvKmTdp1MF9XM8ciJbFt1cz0aNkhXpmmY/gGPW9qtAYDRjXxeb2md/b0sHSmzNQjjlbrQS7vaxAzTL7HT/r67uP6s91aRrZJX7PQsiSgUCgUCoVCoVAoFAqFAg3lP4erT31LpyoSAAAAAElFTkSuQmCC')
+                                                    .modal-tabs__item-info
+                                                        .modal-tabs__item-data.mb-8
+                                                            .d-flex.gap-5.align-items-center
+                                                                span.date.f-12-500 09.09.2024
+                                                                span.time.f-12-500 01:44
+                                                        .modal-tabs__item-status.f-12-500 Выполнен
+                                                .swiper-slide.modal-tabs__item.d-flex.gap-10.fill-pblue.br-10
+                                                    .modal-tabs__item-img
+                                                        img(src="@imgAdmin/icons/online-subscription.png", alt="online subscription")
+                                                    .modal-tabs__item-center.d-flex.gap-10.align-items-center 
+                                                        h4.f-12-500 Интернет подписка
+                                                        .modal-tabs__item-price.f-14-500
+                                                            .d-flex.gap-5.align-items-center
+                                                                span 428
+                                                                svg.wh-20(width='8', height='8', viewBox='0 0 8 8', fill='none', xmlns='http://www.w3.org/2000/svg', xmlns:xlink='http://www.w3.org/1999/xlink')
+                                                                    mask#mask0_346_1237(style='mask-type:alpha', maskUnits='userSpaceOnUse', x='0', y='0', width='8', height='8')
+                                                                        rect(width='8', height='8', fill='url(#pattern0_346_1237)')
+                                                                    g(mask='url(#mask0_346_1237)')
+                                                                        rect(width='8', height='8', fill='white')
+                                                                    defs
+                                                                        pattern#pattern0_346_1237(patternContentUnits='objectBoundingBox', width='1', height='1')
+                                                                            use(xlink:href='#image0_346_1237', transform='scale(0.01)')
+                                                                        image#image0_346_1237(width='100', height='100', xlink:href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAAE6UlEQVR4nO2dS4xURRSGPx/jMCw0Ipj4ANwoGjdGNhIf0QQ1Kgoahp0LNxBA1KDo2p0mQlAkBp8JOyeRiMYFYlzga2GiIIoxPBQH0URomYXPOHNMTc5EQujbM809VXVu15f8m5npO7fq766qe+qcaigUCoVCoVAoFAqFQqFQmCoXA3cCjwCbgQ+Ar4CDQAv4W9XSn4Xf7dS/XQPcAcwq3d4904HFwPPauWOAnKHCNfYAG4H7gIFiUDVnAzcBW4CRGgzopPA/tgL3AucUc/5nGrAKOBTBhHYKw9xKoL/Xh6UngKMJjZBTFO5lrd5bTxGGie8zMEDaaBhYSg9wBfBuBh0uk9R2YA4NZYkuS8WZRoBlNIh+Xb6Kc21pwqR/EfBZBp0pNeljYAZOuVQf6qRh2gfMxhlXAz9m0HlipMPAPJxwGfBDBp0mxjoCzMXBnLEvg86SSPom5zmlv2ETuExSn+S6+noxg86RRArL+qxYmkGnSGI9QEbhkBMZdIgk1m+5TPLvZNAZkoneziE+lboTJDOFSHYSpvfI84ZMUYdSbQ+vy6Dxkqkei21GWHf/lEHDJVMd1a3paKyK2LjBLvUQ8BTwEvBdAlNWxMwOiZmQUBdXAq8C/0S67wPAWUTgtsjvtLq5JmK87RYi8LpzQwLnAx9GuPdXMGYgwVO5FRcC+yPsx5sugRdHNkMsGwMsiHD/91g2IEWyQtWbo3Ua/aJbx2G4uJHOvGd8/+sxJMUeeTsGJ/n6zR1WO3cZ3/+XGJYEjDk0RIAnK64Txvg/De9/FJhp4Md4fYY4NaQF9FVc6yPjNtxu4Md4sYxXQ0Qn8Ha8adyGhw38GB+LPRsyWHGtTcZtCNevnZ3ODVlSca2Xjduww8AP9jo35NqKa203bkMopaudVPUcdRjybYelr/WbLQRja+eYU0P+1SrcqkxL6+X8rwZ+jJcdezPkZ624rWJlhDb8RQ8YcgMwdBq9ATyrk3injMI+Lfh0aUhuQ1YdrInUBpMhK1WGiRXXA39EaoPJpL7XOCI62EYWXBe5HHuPtwdDq44/lbD0fRD4PfKnfIe37HZrQ/qARcDnkY2Y0AveJsBuhqzLK16zTAN6TwNvRTo7pUqrLQzxHH6XxFpoYcgsxxtUklCjWupngsctXEmsLzBko5NJfSgDIyb0HIaEuFAxhCn1wd0eE+Wa+gk5EaNW5DWDG/+0TaBwqIvg4pCedyUZKOxEmnNr5EZ5ntRvJlI5QoyQtTg3ZH+scoRYmzri3JDlNLSkzaMhwymO23i8GEI7Q0JSYZKy6BiZKN4+IQdiF3zGzBwXhzKtB5kM1klm4kjbyIA5evCK9LhaOZ3FuChRaF4yUWj7/WRGE87mlS61gQzp1+PupMe0CziPTLkA2J1BJ0kkfZ3zIZi9dkzssKeD+ufpYcPSUB0GrsIZl2jGnjTwrN7ZOGVGwyb6XXokh2vOBZ5x/pwypsv6bFdT3TBxFIY400jE3OPozHUW+9rmeb6Yaqgl5dfkSQcdzCFqG5sBPb3zSAYGyEnPFo+m3M/IJeSyQjd2JGFCwvKmTdp1MF9XM8ciJbFt1cz0aNkhXpmmY/gGPW9qtAYDRjXxeb2md/b0sHSmzNQjjlbrQS7vaxAzTL7HT/r67uP6s91aRrZJX7PQsiSgUCgUCoVCoVAoFAqFAg3lP4erT31LpyoSAAAAAElFTkSuQmCC')
+                                                    .modal-tabs__item-info
+                                                        .modal-tabs__item-data.mb-8
+                                                            .d-flex.gap-5.align-items-center
+                                                                span.date.f-12-500 09.09.2024
+                                                                span.time.f-12-500 01:44
+                                                        .modal-tabs__item-status.f-12-500 Выполнен
+                                                .swiper-slide.modal-tabs__item.d-flex.gap-10.fill-pblue.br-10
+                                                    .modal-tabs__item-img
+                                                        img(src="@imgAdmin/icons/online-subscription.png", alt="online subscription")
+                                                    .modal-tabs__item-center.d-flex.gap-10.align-items-center 
+                                                        h4.f-12-500 Интернет подписка
+                                                        .modal-tabs__item-price.f-14-500
+                                                            .d-flex.gap-5.align-items-center
+                                                                span 428
+                                                                svg.wh-20(width='8', height='8', viewBox='0 0 8 8', fill='none', xmlns='http://www.w3.org/2000/svg', xmlns:xlink='http://www.w3.org/1999/xlink')
+                                                                    mask#mask0_346_1237(style='mask-type:alpha', maskUnits='userSpaceOnUse', x='0', y='0', width='8', height='8')
+                                                                        rect(width='8', height='8', fill='url(#pattern0_346_1237)')
+                                                                    g(mask='url(#mask0_346_1237)')
+                                                                        rect(width='8', height='8', fill='white')
+                                                                    defs
+                                                                        pattern#pattern0_346_1237(patternContentUnits='objectBoundingBox', width='1', height='1')
+                                                                            use(xlink:href='#image0_346_1237', transform='scale(0.01)')
+                                                                        image#image0_346_1237(width='100', height='100', xlink:href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAAE6UlEQVR4nO2dS4xURRSGPx/jMCw0Ipj4ANwoGjdGNhIf0QQ1Kgoahp0LNxBA1KDo2p0mQlAkBp8JOyeRiMYFYlzga2GiIIoxPBQH0URomYXPOHNMTc5EQujbM809VXVu15f8m5npO7fq766qe+qcaigUCoVCoVAoFAqFQqFQmCoXA3cCjwCbgQ+Ar4CDQAv4W9XSn4Xf7dS/XQPcAcwq3d4904HFwPPauWOAnKHCNfYAG4H7gIFiUDVnAzcBW4CRGgzopPA/tgL3AucUc/5nGrAKOBTBhHYKw9xKoL/Xh6UngKMJjZBTFO5lrd5bTxGGie8zMEDaaBhYSg9wBfBuBh0uk9R2YA4NZYkuS8WZRoBlNIh+Xb6Kc21pwqR/EfBZBp0pNeljYAZOuVQf6qRh2gfMxhlXAz9m0HlipMPAPJxwGfBDBp0mxjoCzMXBnLEvg86SSPom5zmlv2ETuExSn+S6+noxg86RRArL+qxYmkGnSGI9QEbhkBMZdIgk1m+5TPLvZNAZkoneziE+lboTJDOFSHYSpvfI84ZMUYdSbQ+vy6Dxkqkei21GWHf/lEHDJVMd1a3paKyK2LjBLvUQ8BTwEvBdAlNWxMwOiZmQUBdXAq8C/0S67wPAWUTgtsjvtLq5JmK87RYi8LpzQwLnAx9GuPdXMGYgwVO5FRcC+yPsx5sugRdHNkMsGwMsiHD/91g2IEWyQtWbo3Ua/aJbx2G4uJHOvGd8/+sxJMUeeTsGJ/n6zR1WO3cZ3/+XGJYEjDk0RIAnK64Txvg/De9/FJhp4Md4fYY4NaQF9FVc6yPjNtxu4Md4sYxXQ0Qn8Ha8adyGhw38GB+LPRsyWHGtTcZtCNevnZ3ODVlSca2Xjduww8AP9jo35NqKa203bkMopaudVPUcdRjybYelr/WbLQRja+eYU0P+1SrcqkxL6+X8rwZ+jJcdezPkZ624rWJlhDb8RQ8YcgMwdBq9ATyrk3injMI+Lfh0aUhuQ1YdrInUBpMhK1WGiRXXA39EaoPJpL7XOCI62EYWXBe5HHuPtwdDq44/lbD0fRD4PfKnfIe37HZrQ/qARcDnkY2Y0AveJsBuhqzLK16zTAN6TwNvRTo7pUqrLQzxHH6XxFpoYcgsxxtUklCjWupngsctXEmsLzBko5NJfSgDIyb0HIaEuFAxhCn1wd0eE+Wa+gk5EaNW5DWDG/+0TaBwqIvg4pCedyUZKOxEmnNr5EZ5ntRvJlI5QoyQtTg3ZH+scoRYmzri3JDlNLSkzaMhwymO23i8GEI7Q0JSYZKy6BiZKN4+IQdiF3zGzBwXhzKtB5kM1klm4kjbyIA5evCK9LhaOZ3FuChRaF4yUWj7/WRGE87mlS61gQzp1+PupMe0CziPTLkA2J1BJ0kkfZ3zIZi9dkzssKeD+ufpYcPSUB0GrsIZl2jGnjTwrN7ZOGVGwyb6XXokh2vOBZ5x/pwypsv6bFdT3TBxFIY400jE3OPozHUW+9rmeb6Yaqgl5dfkSQcdzCFqG5sBPb3zSAYGyEnPFo+m3M/IJeSyQjd2JGFCwvKmTdp1MF9XM8ciJbFt1cz0aNkhXpmmY/gGPW9qtAYDRjXxeb2md/b0sHSmzNQjjlbrQS7vaxAzTL7HT/r67uP6s91aRrZJX7PQsiSgUCgUCoVCoVAoFAqFAg3lP4erT31LpyoSAAAAAElFTkSuQmCC')
+                                                    .modal-tabs__item-info
+                                                        .modal-tabs__item-data.mb-8
+                                                            .d-flex.gap-5.align-items-center
+                                                                span.date.f-12-500 09.09.2024
+                                                                span.time.f-12-500 01:44
+                                                        .modal-tabs__item-status.f-12-500 Выполнен
+                                                .swiper-slide.modal-tabs__item.d-flex.gap-10.fill-pblue.br-10
+                                                    .modal-tabs__item-img
+                                                        img(src="@imgAdmin/icons/online-subscription.png", alt="online subscription")
+                                                    .modal-tabs__item-center.d-flex.gap-10.align-items-center 
+                                                        h4.f-12-500 Интернет подписка
+                                                        .modal-tabs__item-price.f-14-500
+                                                            .d-flex.gap-5.align-items-center
+                                                                span 428
+                                                                svg.wh-20(width='8', height='8', viewBox='0 0 8 8', fill='none', xmlns='http://www.w3.org/2000/svg', xmlns:xlink='http://www.w3.org/1999/xlink')
+                                                                    mask#mask0_346_1237(style='mask-type:alpha', maskUnits='userSpaceOnUse', x='0', y='0', width='8', height='8')
+                                                                        rect(width='8', height='8', fill='url(#pattern0_346_1237)')
+                                                                    g(mask='url(#mask0_346_1237)')
+                                                                        rect(width='8', height='8', fill='white')
+                                                                    defs
+                                                                        pattern#pattern0_346_1237(patternContentUnits='objectBoundingBox', width='1', height='1')
+                                                                            use(xlink:href='#image0_346_1237', transform='scale(0.01)')
+                                                                        image#image0_346_1237(width='100', height='100', xlink:href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAAE6UlEQVR4nO2dS4xURRSGPx/jMCw0Ipj4ANwoGjdGNhIf0QQ1Kgoahp0LNxBA1KDo2p0mQlAkBp8JOyeRiMYFYlzga2GiIIoxPBQH0URomYXPOHNMTc5EQujbM809VXVu15f8m5npO7fq766qe+qcaigUCoVCoVAoFAqFQqFQmCoXA3cCjwCbgQ+Ar4CDQAv4W9XSn4Xf7dS/XQPcAcwq3d4904HFwPPauWOAnKHCNfYAG4H7gIFiUDVnAzcBW4CRGgzopPA/tgL3AucUc/5nGrAKOBTBhHYKw9xKoL/Xh6UngKMJjZBTFO5lrd5bTxGGie8zMEDaaBhYSg9wBfBuBh0uk9R2YA4NZYkuS8WZRoBlNIh+Xb6Kc21pwqR/EfBZBp0pNeljYAZOuVQf6qRh2gfMxhlXAz9m0HlipMPAPJxwGfBDBp0mxjoCzMXBnLEvg86SSPom5zmlv2ETuExSn+S6+noxg86RRArL+qxYmkGnSGI9QEbhkBMZdIgk1m+5TPLvZNAZkoneziE+lboTJDOFSHYSpvfI84ZMUYdSbQ+vy6Dxkqkei21GWHf/lEHDJVMd1a3paKyK2LjBLvUQ8BTwEvBdAlNWxMwOiZmQUBdXAq8C/0S67wPAWUTgtsjvtLq5JmK87RYi8LpzQwLnAx9GuPdXMGYgwVO5FRcC+yPsx5sugRdHNkMsGwMsiHD/91g2IEWyQtWbo3Ua/aJbx2G4uJHOvGd8/+sxJMUeeTsGJ/n6zR1WO3cZ3/+XGJYEjDk0RIAnK64Txvg/De9/FJhp4Md4fYY4NaQF9FVc6yPjNtxu4Md4sYxXQ0Qn8Ha8adyGhw38GB+LPRsyWHGtTcZtCNevnZ3ODVlSca2Xjduww8AP9jo35NqKa203bkMopaudVPUcdRjybYelr/WbLQRja+eYU0P+1SrcqkxL6+X8rwZ+jJcdezPkZ624rWJlhDb8RQ8YcgMwdBq9ATyrk3injMI+Lfh0aUhuQ1YdrInUBpMhK1WGiRXXA39EaoPJpL7XOCI62EYWXBe5HHuPtwdDq44/lbD0fRD4PfKnfIe37HZrQ/qARcDnkY2Y0AveJsBuhqzLK16zTAN6TwNvRTo7pUqrLQzxHH6XxFpoYcgsxxtUklCjWupngsctXEmsLzBko5NJfSgDIyb0HIaEuFAxhCn1wd0eE+Wa+gk5EaNW5DWDG/+0TaBwqIvg4pCedyUZKOxEmnNr5EZ5ntRvJlI5QoyQtTg3ZH+scoRYmzri3JDlNLSkzaMhwymO23i8GEI7Q0JSYZKy6BiZKN4+IQdiF3zGzBwXhzKtB5kM1klm4kjbyIA5evCK9LhaOZ3FuChRaF4yUWj7/WRGE87mlS61gQzp1+PupMe0CziPTLkA2J1BJ0kkfZ3zIZi9dkzssKeD+ufpYcPSUB0GrsIZl2jGnjTwrN7ZOGVGwyb6XXokh2vOBZ5x/pwypsv6bFdT3TBxFIY400jE3OPozHUW+9rmeb6Yaqgl5dfkSQcdzCFqG5sBPb3zSAYGyEnPFo+m3M/IJeSyQjd2JGFCwvKmTdp1MF9XM8ciJbFt1cz0aNkhXpmmY/gGPW9qtAYDRjXxeb2md/b0sHSmzNQjjlbrQS7vaxAzTL7HT/r67uP6s91aRrZJX7PQsiSgUCgUCoVCoVAoFAqFAg3lP4erT31LpyoSAAAAAElFTkSuQmCC')
+                                                    .modal-tabs__item-info
+                                                        .modal-tabs__item-data.mb-8
+                                                            .d-flex.gap-5.align-items-center
+                                                                span.date.f-12-500 09.09.2024
+                                                                span.time.f-12-500 01:44
+                                                        .modal-tabs__item-status.f-12-500 Выполнен
+                                                .swiper-slide.modal-tabs__item.d-flex.gap-10.fill-pblue.br-10
+                                                    .modal-tabs__item-img
+                                                        img(src="@imgAdmin/icons/online-subscription.png", alt="online subscription")
+                                                    .modal-tabs__item-center.d-flex.gap-10.align-items-center 
+                                                        h4.f-12-500 Интернет подписка
+                                                        .modal-tabs__item-price.f-14-500
+                                                            .d-flex.gap-5.align-items-center
+                                                                span 428
+                                                                svg.wh-20(width='8', height='8', viewBox='0 0 8 8', fill='none', xmlns='http://www.w3.org/2000/svg', xmlns:xlink='http://www.w3.org/1999/xlink')
+                                                                    mask#mask0_346_1237(style='mask-type:alpha', maskUnits='userSpaceOnUse', x='0', y='0', width='8', height='8')
+                                                                        rect(width='8', height='8', fill='url(#pattern0_346_1237)')
+                                                                    g(mask='url(#mask0_346_1237)')
+                                                                        rect(width='8', height='8', fill='white')
+                                                                    defs
+                                                                        pattern#pattern0_346_1237(patternContentUnits='objectBoundingBox', width='1', height='1')
+                                                                            use(xlink:href='#image0_346_1237', transform='scale(0.01)')
+                                                                        image#image0_346_1237(width='100', height='100', xlink:href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAAE6UlEQVR4nO2dS4xURRSGPx/jMCw0Ipj4ANwoGjdGNhIf0QQ1Kgoahp0LNxBA1KDo2p0mQlAkBp8JOyeRiMYFYlzga2GiIIoxPBQH0URomYXPOHNMTc5EQujbM809VXVu15f8m5npO7fq766qe+qcaigUCoVCoVAoFAqFQqFQmCoXA3cCjwCbgQ+Ar4CDQAv4W9XSn4Xf7dS/XQPcAcwq3d4904HFwPPauWOAnKHCNfYAG4H7gIFiUDVnAzcBW4CRGgzopPA/tgL3AucUc/5nGrAKOBTBhHYKw9xKoL/Xh6UngKMJjZBTFO5lrd5bTxGGie8zMEDaaBhYSg9wBfBuBh0uk9R2YA4NZYkuS8WZRoBlNIh+Xb6Kc21pwqR/EfBZBp0pNeljYAZOuVQf6qRh2gfMxhlXAz9m0HlipMPAPJxwGfBDBp0mxjoCzMXBnLEvg86SSPom5zmlv2ETuExSn+S6+noxg86RRArL+qxYmkGnSGI9QEbhkBMZdIgk1m+5TPLvZNAZkoneziE+lboTJDOFSHYSpvfI84ZMUYdSbQ+vy6Dxkqkei21GWHf/lEHDJVMd1a3paKyK2LjBLvUQ8BTwEvBdAlNWxMwOiZmQUBdXAq8C/0S67wPAWUTgtsjvtLq5JmK87RYi8LpzQwLnAx9GuPdXMGYgwVO5FRcC+yPsx5sugRdHNkMsGwMsiHD/91g2IEWyQtWbo3Ua/aJbx2G4uJHOvGd8/+sxJMUeeTsGJ/n6zR1WO3cZ3/+XGJYEjDk0RIAnK64Txvg/De9/FJhp4Md4fYY4NaQF9FVc6yPjNtxu4Md4sYxXQ0Qn8Ha8adyGhw38GB+LPRsyWHGtTcZtCNevnZ3ODVlSca2Xjduww8AP9jo35NqKa203bkMopaudVPUcdRjybYelr/WbLQRja+eYU0P+1SrcqkxL6+X8rwZ+jJcdezPkZ624rWJlhDb8RQ8YcgMwdBq9ATyrk3injMI+Lfh0aUhuQ1YdrInUBpMhK1WGiRXXA39EaoPJpL7XOCI62EYWXBe5HHuPtwdDq44/lbD0fRD4PfKnfIe37HZrQ/qARcDnkY2Y0AveJsBuhqzLK16zTAN6TwNvRTo7pUqrLQzxHH6XxFpoYcgsxxtUklCjWupngsctXEmsLzBko5NJfSgDIyb0HIaEuFAxhCn1wd0eE+Wa+gk5EaNW5DWDG/+0TaBwqIvg4pCedyUZKOxEmnNr5EZ5ntRvJlI5QoyQtTg3ZH+scoRYmzri3JDlNLSkzaMhwymO23i8GEI7Q0JSYZKy6BiZKN4+IQdiF3zGzBwXhzKtB5kM1klm4kjbyIA5evCK9LhaOZ3FuChRaF4yUWj7/WRGE87mlS61gQzp1+PupMe0CziPTLkA2J1BJ0kkfZ3zIZi9dkzssKeD+ufpYcPSUB0GrsIZl2jGnjTwrN7ZOGVGwyb6XXokh2vOBZ5x/pwypsv6bFdT3TBxFIY400jE3OPozHUW+9rmeb6Yaqgl5dfkSQcdzCFqG5sBPb3zSAYGyEnPFo+m3M/IJeSyQjd2JGFCwvKmTdp1MF9XM8ciJbFt1cz0aNkhXpmmY/gGPW9qtAYDRjXxeb2md/b0sHSmzNQjjlbrQS7vaxAzTL7HT/r67uP6s91aRrZJX7PQsiSgUCgUCoVCoVAoFAqFAg3lP4erT31LpyoSAAAAAElFTkSuQmCC')
+                                                    .modal-tabs__item-info
+                                                        .modal-tabs__item-data.mb-8
+                                                            .d-flex.gap-5.align-items-center
+                                                                span.date.f-12-500 09.09.2024
+                                                                span.time.f-12-500 01:44
+                                                        .modal-tabs__item-status.f-12-500 Выполнен
+                                                .swiper-slide.modal-tabs__item.d-flex.gap-10.fill-pblue.br-10
+                                                    .modal-tabs__item-img
+                                                        img(src="@imgAdmin/icons/online-subscription.png", alt="online subscription")
+                                                    .modal-tabs__item-center.d-flex.gap-10.align-items-center 
+                                                        h4.f-12-500 Интернет подписка
+                                                        .modal-tabs__item-price.f-14-500
+                                                            .d-flex.gap-5.align-items-center
+                                                                span 428
+                                                                svg.wh-20(width='8', height='8', viewBox='0 0 8 8', fill='none', xmlns='http://www.w3.org/2000/svg', xmlns:xlink='http://www.w3.org/1999/xlink')
+                                                                    mask#mask0_346_1237(style='mask-type:alpha', maskUnits='userSpaceOnUse', x='0', y='0', width='8', height='8')
+                                                                        rect(width='8', height='8', fill='url(#pattern0_346_1237)')
+                                                                    g(mask='url(#mask0_346_1237)')
+                                                                        rect(width='8', height='8', fill='white')
+                                                                    defs
+                                                                        pattern#pattern0_346_1237(patternContentUnits='objectBoundingBox', width='1', height='1')
+                                                                            use(xlink:href='#image0_346_1237', transform='scale(0.01)')
+                                                                        image#image0_346_1237(width='100', height='100', xlink:href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAAE6UlEQVR4nO2dS4xURRSGPx/jMCw0Ipj4ANwoGjdGNhIf0QQ1Kgoahp0LNxBA1KDo2p0mQlAkBp8JOyeRiMYFYlzga2GiIIoxPBQH0URomYXPOHNMTc5EQujbM809VXVu15f8m5npO7fq766qe+qcaigUCoVCoVAoFAqFQqFQmCoXA3cCjwCbgQ+Ar4CDQAv4W9XSn4Xf7dS/XQPcAcwq3d4904HFwPPauWOAnKHCNfYAG4H7gIFiUDVnAzcBW4CRGgzopPA/tgL3AucUc/5nGrAKOBTBhHYKw9xKoL/Xh6UngKMJjZBTFO5lrd5bTxGGie8zMEDaaBhYSg9wBfBuBh0uk9R2YA4NZYkuS8WZRoBlNIh+Xb6Kc21pwqR/EfBZBp0pNeljYAZOuVQf6qRh2gfMxhlXAz9m0HlipMPAPJxwGfBDBp0mxjoCzMXBnLEvg86SSPom5zmlv2ETuExSn+S6+noxg86RRArL+qxYmkGnSGI9QEbhkBMZdIgk1m+5TPLvZNAZkoneziE+lboTJDOFSHYSpvfI84ZMUYdSbQ+vy6Dxkqkei21GWHf/lEHDJVMd1a3paKyK2LjBLvUQ8BTwEvBdAlNWxMwOiZmQUBdXAq8C/0S67wPAWUTgtsjvtLq5JmK87RYi8LpzQwLnAx9GuPdXMGYgwVO5FRcC+yPsx5sugRdHNkMsGwMsiHD/91g2IEWyQtWbo3Ua/aJbx2G4uJHOvGd8/+sxJMUeeTsGJ/n6zR1WO3cZ3/+XGJYEjDk0RIAnK64Txvg/De9/FJhp4Md4fYY4NaQF9FVc6yPjNtxu4Md4sYxXQ0Qn8Ha8adyGhw38GB+LPRsyWHGtTcZtCNevnZ3ODVlSca2Xjduww8AP9jo35NqKa203bkMopaudVPUcdRjybYelr/WbLQRja+eYU0P+1SrcqkxL6+X8rwZ+jJcdezPkZ624rWJlhDb8RQ8YcgMwdBq9ATyrk3injMI+Lfh0aUhuQ1YdrInUBpMhK1WGiRXXA39EaoPJpL7XOCI62EYWXBe5HHuPtwdDq44/lbD0fRD4PfKnfIe37HZrQ/qARcDnkY2Y0AveJsBuhqzLK16zTAN6TwNvRTo7pUqrLQzxHH6XxFpoYcgsxxtUklCjWupngsctXEmsLzBko5NJfSgDIyb0HIaEuFAxhCn1wd0eE+Wa+gk5EaNW5DWDG/+0TaBwqIvg4pCedyUZKOxEmnNr5EZ5ntRvJlI5QoyQtTg3ZH+scoRYmzri3JDlNLSkzaMhwymO23i8GEI7Q0JSYZKy6BiZKN4+IQdiF3zGzBwXhzKtB5kM1klm4kjbyIA5evCK9LhaOZ3FuChRaF4yUWj7/WRGE87mlS61gQzp1+PupMe0CziPTLkA2J1BJ0kkfZ3zIZi9dkzssKeD+ufpYcPSUB0GrsIZl2jGnjTwrN7ZOGVGwyb6XXokh2vOBZ5x/pwypsv6bFdT3TBxFIY400jE3OPozHUW+9rmeb6Yaqgl5dfkSQcdzCFqG5sBPb3zSAYGyEnPFo+m3M/IJeSyQjd2JGFCwvKmTdp1MF9XM8ciJbFt1cz0aNkhXpmmY/gGPW9qtAYDRjXxeb2md/b0sHSmzNQjjlbrQS7vaxAzTL7HT/r67uP6s91aRrZJX7PQsiSgUCgUCoVCoVAoFAqFAg3lP4erT31LpyoSAAAAAElFTkSuQmCC')
+                                                    .modal-tabs__item-info
+                                                        .modal-tabs__item-data.mb-8
+                                                            .d-flex.gap-5.align-items-center
+                                                                span.date.f-12-500 09.09.2024
+                                                                span.time.f-12-500 01:44
+                                                        .modal-tabs__item-status.f-12-500 Выполнен
+                                        .swiper-scrollbar

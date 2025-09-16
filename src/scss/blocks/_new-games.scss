@@ -1,0 +1,53 @@
+.new-games {
+    padding-top: 21px;
+    padding-bottom: 40px;
+    &__header {
+        margin-bottom: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    &__control {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    &__card, .swiper-slide {
+        margin: 15px 20px;
+        width: 250px;
+        height: 300px;
+        border-radius: 20px;
+        box-shadow: var(--box-shadow);
+        overflow: hidden;
+        &.card-medium {
+            width: 433px;
+            height: 300px;
+        }
+    }
+    & .swiper-scrollbar.swiper-scrollbar-horizontal {
+        position: relative;
+        margin-top: 28px;
+        top: auto;
+        bottom: auto;
+        left: 0;
+        height: 3px;
+        display: flex;
+        align-items: center;
+        background-color: var(--color-white-trc-30);
+    }
+    & .swiper-scrollbar .swiper-scrollbar-drag {
+        top: 0;
+        height: 5px;
+        background-color: var(--color-melon-yellow);
+        border-radius: 2px;
+    }
+}
+.control-btn {
+    width: 30px;
+    height: 30px;
+    background: url("../img/icons/arrow-prev-next.svg") no-repeat center/50% var(--color-melon-yellow);
+    border-radius: 50%;
+    &.btn-next {
+        transform: scaleX(-1);
+    }
+}

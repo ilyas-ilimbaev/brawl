@@ -1,0 +1,93 @@
+extends ./../layouts/main.pug
+
+block variables
+    - const title = "Купить примогемы и Луну в Genshin Impact";
+block styles
+    link(rel="stylesheet", href="css/pages/product.min.css")
+block content
+    .wrapper
+        include ./../blocks/header.pug
+        main.main
+            .large-container
+                .main__wrap
+                    include ./../sections/sidenav.pug
+                    include ./../sections/product.pug
+        .popup.mini.prod
+            .popup__wrapper
+                .popup__close
+                    svg(width='11', height='12', viewBox='0 0 11 12', fill='none', xmlns='http://www.w3.org/2000/svg')
+                        path(d='M0.70025 0.799999H2.54025L5.46825 4.896L8.39625 0.799999H10.2683L6.47625 6.176L10.5723 12H8.68425L5.46825 7.536L2.26825 12H0.42825L4.50825 6.24L0.70025 0.799999Z', fill='#F4B000')
+                .blur.bt-r
+                h3.popup__title Вы уверены?
+                .popup__btns
+                    button.popup__btn.enter Подтвердить
+                    button.popup__btn.cancel Отменить
+            .popup__overlay
+
+    script.
+        //open kuponesi
+        const bonusView = document.querySelector(".bonus-view");
+        const bonusViewBtn = document.querySelector(".bonus-view__btn");
+        const bonusBtnOther = document.querySelector(".bonus-btn.other");
+        const bonusBtnUndo = document.querySelector(".bonus-btn.undo");
+        const bonusHidden = document.querySelector(".bonus-hidden");
+        const couponList = document.querySelector('.coupon-list');
+        const couponItemBtn = document.querySelectorAll(".coupon-item__btn");
+        const prodCartForm = document.querySelector('.product__cart-form');
+        const prodCartList = document.querySelector('.product__cart-list');
+        bonusView.addEventListener('click', function () {
+            bonusView.classList.add("hidden");
+            couponList.classList.add("view");
+            prodCartForm.classList.add("hidden");
+            prodCartList.classList.add("hidden");
+        });
+        couponItemBtn.forEach(item => {
+            item.addEventListener('click', function() {
+                bonusView.classList.add("hidden");          
+                bonusHidden.classList.add("visible");
+                couponList.classList.remove("view");
+                prodCartForm.classList.remove("hidden");
+                prodCartList.classList.remove("hidden");
+            });
+        });
+        bonusBtnOther.addEventListener('click', function () {
+            bonusView.classList.add("hidden");
+            couponList.classList.add("view");
+            prodCartForm.classList.add("hidden");
+            prodCartList.classList.add("hidden");
+        });
+        bonusBtnUndo.addEventListener('click', function () {
+            bonusView.classList.remove("hidden");
+            bonusHidden.classList.remove("visible");
+        });
+
+        const productPerkSwiper = new Swiper('.product__perks .swiper.mySwiper', {
+            direction: 'vertical',
+            slidesPerView: 'auto',
+            spaceBetween: 20,
+            freeMode: true,
+            scrollbar: {
+                el: '.product__perks .swiper-scrollbar',
+            },
+            mousewheel: true,
+        });
+        const productListSwiper = new Swiper('.product__cart-list .swiper.mySwiper', {
+            direction: 'vertical',
+            slidesPerView: 'auto',
+            spaceBetween: 10,
+            freeMode: true,
+            scrollbar: {
+                el: '.product__cart-list .swiper-scrollbar',
+            },
+            mousewheel: true,
+        });
+        const productListCoupon = new Swiper('.coupon-list .swiper.mySwiper', {
+            direction: 'vertical',
+            slidesPerView: 'auto',
+            spaceBetween: 10,
+            freeMode: true,
+            scrollbar: {
+                el: '.coupon-list .swiper-scrollbar',
+            },
+            mousewheel: true,
+        });

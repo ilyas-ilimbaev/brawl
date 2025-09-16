@@ -1,0 +1,40 @@
+.content
+    .library
+        .library__header
+            ul.library__nav.swiper
+                .swiper-wrapper
+                    each item in ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'В', 'И', 'М', 'П']
+                        li.library__nav-item.swiper-slide
+                            a.library__nav-item-link(href="#")= item
+            .swiper-scrollbar
+        section.library__content
+            +libraryCategory('A', [
+                { title: 'Arena Breakout', img: '@img/library/arena-breakout.jpg' },
+                { title: 'Apex Legends', img: '@img/library/apex-legends.jpg' },
+                { title: 'ASTRA: Knights of Veda', img: '@img/library/astra-knights-veda.jpg' },
+                { title: 'Aether Gazer', img: '@img/library/aether-gazer.jpg' }
+            ])
+            +libraryCategory('B', [
+                { title: 'Battle.net', img: '@img/library/battle-net.jpg' },
+                { title: 'Blood Strike', img: '@img/library/blood-strike.jpg' },
+                { title: 'BlockmanGo', img: '@img/library/blockmanGo.jpg' },
+                { title: 'Bullet Echo', img: '@img/library/BulletEcho.jpg' },
+                { title: 'Battlefield 2042', img: '@img/library/Battlefield-2042.jpg'}
+            ])
+            +libraryCategory('C', [
+                { title: 'Cookie Run: Kingdom', img: '@img/library/cookie-run-kingdom.jpg' },
+                { title: 'Clip Studio Paint', img: '@img/library/clip-studiopaint.jpg' },
+                { title: 'COD: Mobile', img: '@img/library/cod-mobile.jpg' },
+            ])
+            +libraryCategory('D', [
+                { title: 'DragonHeir: Silent Gods', img: '@img/library/DragonHeir-silent-gods.jpg' },
+                { title: 'DMC: Peak of Combat ', img: '@img/library/dmc-peak-combat.jpg' },
+                { title: 'Dead By Daylight Mobile', img: '@img/library/Dead-By-Daylight-Mobile.jpg' },
+                { title: 'Discord Nitro', img: '@img/library/Discord-Nitro.jpg' }
+            ])
+            +libraryCategory('E', [
+                { title: 'Eggy Party', img: '@img/library/Eggy-Party.jpg' },
+                { title: 'EVE Echoes', img: '@img/library/EVE-Echoes.jpg' }
+            ])
+
+

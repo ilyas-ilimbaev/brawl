@@ -1,0 +1,172 @@
+.admpnl
+    .admpnl__row
+        .admpnl__col.pd-22.fill-pblue
+            .d-flex.gap-15
+                form.admpnl__cardGames.formGames
+                    .formGames-item.formGames-item__poster
+                        input.formGames-poster.pos-ab-center(type="file" accept="image/png, image/jpeg, image/jpg, image/webp")
+                        button.admpnl__btn-add.notext +
+                        button.admpnl__btn-edit.pos-ab-tr.big-ic
+                    .formGames-center
+                        .d-flex.gap-30
+                            .formGames-col.mw-347
+                                .formGames-item
+                                    input.cardGames-name(type="text" placeholder="Название игры")
+                                    button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                .d-flex
+                                    .formGames-item
+                                        input.formGames-tag(type="text" placeholder="Товар/тэг")
+                                        button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                    .formGames-item
+                                        input.formGames-tag(type="text" placeholder="Товар/тэг")
+                                        button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                .formGames-item.tagBenefits
+                                    input.formGames-tagBenefits(type="text" placeholder="Тэг/преимущество")
+                                    button.admpnl__btn-add.notext.mini +
+                                    button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                            .formGames-col
+                                .formGames-item.formGames-avatar
+                                    input#cardGamesAvatar.pos-ab-center(type="file" accept="image/png, image/jpeg, image/jpg, image/webp")
+                                    button.admpnl__btn-add.notext +
+                                    button.admpnl__btn-edit.pos-ab-tr.sm-ic
+                        .d-flex
+                            .formGames-col
+                                .formGames-item.tagBenefits
+                                    input.formGames-tagBenefits(type="text" placeholder="Тэг/преимущество")
+                                    button.admpnl__btn-add.notext.mini +
+                                    button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                            .formGames-col
+                                .d-flex
+                                    .formGames-item.d-flex.pd-10-25
+                                        label.formGames-label(for="cardGames-new") Новинка
+                                        .formGames-checkboxes
+                                            input.formGames-checkbox(id="cardGames-new" type="checkbox" checked)
+                                            .formGames-checkbox__cust
+                                                .formGames-checkbox__cust-item
+                                    .formGames-item.d-flex.pd-10-25
+                                        label.formGames-label(for="cardGames-popular") Популярный
+                                        .formGames-checkboxes
+                                            input.formGames-checkbox(id="cardGames-popular" type="checkbox" checked)
+                                            .formGames-checkbox__cust
+                                                .formGames-checkbox__cust-item
+                                .formGames-item.d-flex.pd-10-25
+                                    label.formGames-label(for="cardGames-pinBanner") Разместить на главном банере
+                                    .formGames-checkboxes
+                                        input.formGames-checkbox(id="cardGames-pinBanner" type="checkbox" checked)
+                                        .formGames-checkbox__cust
+                                            .formGames-checkbox__cust-item
+                form.admpnl__pageGames.formGames
+                    .d-flex.gap-15
+                        .formGames-col
+                            .formGames-item.pageGames-item__poster
+                                input#pageGamesPoster.pos-ab-center(type="file" accept="image/png, image/jpeg, image/jpg, image/webp")
+                                button.admpnl__btn-add.notext +
+                                button.admpnl__btn-edit.pos-ab-tr.ic.--big
+                        .formGames-col.w-100-prcnt
+                            .d-flex.mb-10.gap-15
+                                .formGames-item
+                                    input#pageGamesTitle(type="text" placeholder="Главный заголовок")
+                                    button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                .d-flex.gap-15
+                                    button.admpnl__btn-act.admpnl__btn-confirm
+                                        svg(width='20', height='20', viewBox='0 0 20 20', fill='none', xmlns='http://www.w3.org/2000/svg', xmlns:xlink='http://www.w3.org/1999/xlink')
+                                            mask#mask0_299_23(style='mask-type:alpha', maskUnits='userSpaceOnUse', x='0', y='0', width='20', height='20')
+                                                rect(width='20', height='20', fill='url(#pattern0_299_23)')
+                                            g(mask='url(#mask0_299_23)')
+                                                rect(width='20', height='20', fill='white')
+                                            defs
+                                                pattern#pattern0_299_23(patternContentUnits='objectBoundingBox', width='1', height='1')
+                                                    use(xlink:href='#image0_299_23', transform='scale(0.01)')
+                                                        image#image0_299_23(width='100', height='100', xlink:href='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAABx0lEQVR4nO3aMYoUQRhH8YdoKHzUph7B1EQwWLyB5p5ETyB9AC/gIbyALIKRt5AFQXYjZWRhBmRxmVZw6t9V7weVfzWP6ma6GyRJkiRJkiRJkiRJkk7vIfAOuASugffAWYc5BDTgM7C7tT4C9/yFTquAT3+IcVhPTzzP1NodJ+P39aL3kLNoK2L8AB71HnQGbUWMm/W696AzqCP3jMNaeg86gzJGDmMEMUYQYwQxRhBjBDFGEGMEMUYQYwQxRhBjBCmfTeUoY+QoY+QoY+QoY+QoY+QoY+QoY+QoY+SoUWPcZ9zvpt6yETcfCL8BvgI/gQvgCdvQRovBPsbtDVwB52RrI8ZgfzJ2G4vSRo3xYH+Z2m0oShs1xsHFkY0lRWmjx2B/A7/aQJQ2Q4yDZ8D3FVGed5qvRv2fscUoNWOM1Cg1c4y0KGWMnChljJwoZYycKGWMnChljJwoZYycKGWMnChljJwoZYycKGWMnChljJwoZYz/73zl+5SXM73P2MJJ2c3+1HZrUZbeGxjRv0ZZeg8+sr+NsvQeeAZroyy9B53JsShL7wFndFeUpfdgM3sMfAC+AV+AV70HkiRJkiRJkiRJkiRJxPgFFxnvlaWym3MAAAAASUVORK5CYII=')
+                                    button.admpnl__btn-act.admpnl__btn-undo
+                                        svg(width='108', height='108', viewBox='0 0 108 108', fill='none', xmlns='http://www.w3.org/2000/svg')
+                                            path(fill-rule='evenodd', clip-rule='evenodd', d='M54 108C83.8234 108 108 83.8234 108 54C108 24.1766 83.8234 0 54 0C43.287 0 33.3027 3.11963 24.9058 8.5C9.92708 18.0978 0 34.8896 0 54C0 83.8234 24.1766 108 54 108ZM27 87C9.37334 72.3988 7.16613 44.845 20.3784 27C22.2696 24.4456 24.4768 22.0901 27 20C27.4953 19.5897 27.9954 19.1916 28.5 18.8056C44.9992 6.18582 66.304 6.58395 82.5 20C99.9629 34.4655 102.292 61.644 89.486 79.5C87.5156 82.2475 85.187 84.7742 82.5 87C82.1162 87.3179 81.7296 87.6285 81.3402 87.9317C64.7946 100.819 43.3075 100.508 27 87Z', fill='#F40000')
+                                            path(d='M27 20C24.4768 22.0901 22.2696 24.4456 20.3784 27L81.3402 87.9317C81.7296 87.6285 82.1162 87.3179 82.5 87C85.187 84.7742 87.5156 82.2475 89.486 79.5L28.5 18.8056C27.9954 19.1916 27.4953 19.5897 27 20Z', fill='#F40000')
+                            .formGames-item.mb-10
+                                input#pageGamesSubTitle(type="text" placeholder="Подзаголовок")
+                                button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                            .formGames-item
+                                textarea#pageGamesMore(name="" placeholder="Дополнительная информация") 
+                                button.admpnl__btn-add.notext.mini +
+                                button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                    .formGames-item.guide.mt-17
+                        input#pageGamesGuide(type="text" placeholder="Гайд, как совершить покупку")
+                        button.admpnl__btn-add.text.mt-15 Добавить изображение
+                        button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+            .d-flex.gap-10.mt-20
+                form.admpnl__faqGames.faqGames
+                    h6 Вопросы и ответы
+                    .sliderWrapp
+                        .swiper.mySwiper
+                            .swiper-wrapper
+                                .swiper-slide.faqGames-item
+                                    .faqGames-item__header
+                                        h3 Что такое примогемы в Genshin Impact?
+                                        input(type="text" name="titleFaq" placeholder="Что такое примогемы в Genshin Impact?")
+                                        button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                    .faqGames-item__content
+                                        .faqGames-item__desc
+                                            textarea(type="text" name="textFaq" placeholder="Примогемы в геншине — одна из самых ценных валют...")
+                                            p Примогемы в геншине — одна из самых ценных валют. За неё можно купить молитвы на лимитированных по времени персонажей, смолу для их прокачки и выбивания артефактов.(=^･ω･^=)
+                                .swiper-slide.faqGames-item
+                                    .faqGames-item__header
+                                        h3 Что такое примогемы в Genshin Impact?
+                                        input(type="text" name="titleFaq" placeholder="Что такое примогемы в Genshin Impact?")
+                                        button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                    .faqGames-item__content
+                                        .faqGames-item__desc
+                                            textarea(type="text" name="textFaq" placeholder="Примогемы в геншине — одна из самых ценных валют...")
+                                            p Примогемы в геншине — одна из самых ценных валют. За неё можно купить молитвы на лимитированных по времени персонажей, смолу для их прокачки и выбивания артефактов.(=^･ω･^=)
+                                .swiper-slide.faqGames-item
+                                    .faqGames-item__header
+                                        h3 Что такое примогемы в Genshin Impact?
+                                        input(type="text" name="titleFaq" placeholder="Что такое примогемы в Genshin Impact?")
+                                        button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                    .faqGames-item__content
+                                        .faqGames-item__desc
+                                            textarea(type="text" name="textFaq" placeholder="Примогемы в геншине — одна из самых ценных валют...")
+                                            p Примогемы в геншине — одна из самых ценных валют. За неё можно купить молитвы на лимитированных по времени персонажей, смолу для их прокачки и выбивания артефактов.(=^･ω･^=)
+                                .swiper-slide.faqGames-item
+                                    .faqGames-item__header
+                                        h3 Что такое примогемы в Genshin Impact?
+                                        input(type="text" name="titleFaq" placeholder="Что такое примогемы в Genshin Impact?")
+                                        button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                    .faqGames-item__content
+                                        .faqGames-item__desc
+                                            textarea(type="text" name="textFaq" placeholder="Примогемы в геншине — одна из самых ценных валют...")
+                                            p Примогемы в геншине — одна из самых ценных валют. За неё можно купить молитвы на лимитированных по времени персонажей, смолу для их прокачки и выбивания артефактов.(=^･ω･^=)
+                                .swiper-slide.faqGames-item
+                                    .faqGames-item__header
+                                        h3 Что такое примогемы в Genshin Impact?
+                                        input(type="text" name="titleFaq" placeholder="Что такое примогемы в Genshin Impact?")
+                                        button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                    .faqGames-item__content
+                                        .faqGames-item__desc
+                                            textarea(type="text" name="textFaq" placeholder="Примогемы в геншине — одна из самых ценных валют...")
+                                            p Примогемы в геншине — одна из самых ценных валют. За неё можно купить молитвы на лимитированных по времени персонажей, смолу для их прокачки и выбивания артефактов.(=^･ω･^=)
+                                .swiper-slide.faqGames-item
+                                    .faqGames-item__header
+                                        h3 Что такое примогемы в Genshin Impact?
+                                        input(type="text" name="titleFaq" placeholder="Что такое примогемы в Genshin Impact?")
+                                        button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                                    .faqGames-item__content
+                                        .faqGames-item__desc
+                                            textarea(type="text" name="textFaq" placeholder="Примогемы в геншине — одна из самых ценных валют...")
+                                            p Примогемы в геншине — одна из самых ценных валют. За неё можно купить молитвы на лимитированных по времени персонажей, смолу для их прокачки и выбивания артефактов.(=^･ω･^=)
+                        .swiper-scrollbar
+                form.admpnl__seoForm.seoForm
+                    .seoForm-header
+                        h6 СЕО Текст
+                        button.admpnl__btn-edit.pos-ab-tr.ic.--mini
+                    .sliderWrapp
+                        .swiper.mySwiper
+                            .swiper-wrapper
+                                .swiper-slide.seoForm-item
+                                    .seoForm-item__inputs
+                                        input(type="text" placeholder="Title")
+                                        input(type="text" placeholder="Description")
+                                    .seoForm-item__content
+                                        h3 СЕО Заголовок </h1>
+                                        .seoForm-item__desc
+                                            p А ещё акционеры крупнейших компаний смешаны с не уникальными данными до степени совершенной неузнаваемости, из-за чего возрастает их статус бесполезности. В целом, конечно, убеждённость некоторых оппонентов обеспечивает актуальность инновационных методов управления процессами. Принимая во внимание показатели успешности, синтетическое тестирование обеспечивает широкому кругу (специалистов) участие в формировании переосмысления внешнеэкономических политик. Учитывая ключевые сценарии поведения, выбранный нами инновационный путь требует от нас анализа переосмысления внешнеэкономических политик. Но высококачественный прототип будущего проекта играет важную роль в формировании переосмысления внешнеэкономических политик.
+                        .swiper-scrollbar

@@ -1,0 +1,193 @@
+.games{
+    &.repln .games__cards{
+        margin-top: 20px;
+    }
+    &__cards {
+        margin-top: 35px;
+        margin-bottom: 25px;
+        padding: 0 10px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+    &__card {
+        position: relative;
+        padding: 10px 12px;
+        width: calc(34.03% - 25px);
+        display: grid;
+        background-color: var(--color-green-blue);
+        transition: all .3s ease-in-out;
+        border-radius: 20px;
+        z-index: 1;
+        overflow: hidden;
+        &:hover{
+            box-shadow: var(--box-shadow-blur-15);
+        }
+        &.card-advert {
+            padding: 0;
+        }
+        .card-advert__discount {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 170px;
+            height: 58px;
+        }
+        &-img {
+            width: 100%;
+            height: 161px;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        &-center {
+            margin-bottom: 31px;
+            padding-top: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        &-more {
+            h3 {
+                font-size: 20px;
+                font-weight: 600;
+                color: var(--color-white);
+            }
+        }
+        &-tags {
+            margin-top: 13px;
+            max-width: 186px;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        &-tag {
+            padding: 7px 9px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 8px;
+            font-weight: 500;
+            color: var(--color-white);
+            background-color: var(--color-purple-blue);
+            border-radius: 20px;
+            .icon {
+                width: 12px;
+                height: 12px;
+            }
+        }
+        &-avatar {
+            width: 73px;
+            height: 73px;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        &-bottom {
+            margin-top: auto;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        &-any {
+            width: 40.7%;
+            min-width: 120px;
+            padding: 15px 19px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            font-size: 10px;
+            font-weight: 500;
+            color: var(--color-white);
+            background-color: var(--color-purple-blue);
+            border-radius: 20px;
+            &-ic {
+                width: 17px;
+                height: 17px;
+                flex-shrink: 0;
+            }
+            &.rating{
+                padding: 11px 0;
+                display: flex;
+                flex-direction: column-reverse;
+                .games__card-any-ic{
+                    width: 100%;
+                    height: 15px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 2px;
+                    img {
+                        width: 15px;
+                        height: 15px;
+                    }
+                }
+            }
+            .rating-total{
+                margin-left: 6px;
+                font-size: 12px;
+                font-weight: 500;
+                color: var(--color-white);
+            }
+        }
+        &-btn {
+            padding: 14px 0;
+            width: 56.9%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--color-white);
+            transition: all .3s ease-in-out;
+            background-color: var(--color-melon-yellow);
+            border-radius: 25px;
+            &::after{
+                content: "";
+                position: relative;
+                display: block;
+                width: 19px;
+                height: 19px;
+                border-radius: 50%;
+                background: url("../img/icons/ruble.svg") no-repeat center var(--color-melon-yellow);
+            }
+            &.active, &:hover{
+                color: var(--color-melon-yellow);
+                background-color: var(--color-white);
+            }
+        }
+    }
+}
+.load-games{
+    display: block;
+    margin: 0 auto;
+    padding: 18px 35px;
+    max-width: 194px;
+    width: 100%;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--color-white);
+    transition: all .3s ease-in-out;
+    background-color: var(--color-melon-yellow);
+    border-radius: 25px;
+    &:hover{
+        color: var(--color-melon-yellow);
+        background-color: var(--color-white);
+    }
+}
+.review{
+    margin-top: 30px;
+    padding: 33px 44px 44px 67px;
+    background-color: var(--color-green-blue);
+    border-radius: 20px;
+    &__desc{
+        margin-top: 30px;
+        p{
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--color-white);
+        }
+    }
+}

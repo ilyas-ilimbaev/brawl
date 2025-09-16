@@ -1,0 +1,64 @@
+.faq{
+    position: relative;
+    padding: 38px 30px 14px 30px;
+    background-color: var(--color-green-blue);
+    border-radius: 20px;
+    &-title {
+        margin-bottom: 25px;
+        font-size: 18px;
+        font-weight: 600;
+        color: var(--color-white);
+    }
+    .swiper {
+        padding-right: 17px;
+        width: 100%;
+        height: 280px;
+    }
+    &-item {
+        padding: 10px 15px;
+        background-color: var(--color-purple-blue);
+        border-radius: 20px;
+        &:not(:last-child){
+            margin-bottom: 20px;
+        }
+        &-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+            h4 {
+                font-size: 14px;
+                font-weight: 600;
+                color: var(--color-white);
+            }
+            &.open .product__faq-ic {
+                transform: rotate(180deg);
+            }
+        }
+        &-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: all .3s ease-in-out;
+        }
+        &-desc {
+            padding-top: 15px;
+            padding-left: 25px;
+            p {
+                font-size: 12px;
+                font-weight: 400;
+                color: var(--color-white);
+            }
+        }
+    }
+    &-ic {
+        width: 15px;
+        height: 15px;
+        transition: all .2s ease-in-out;
+        background: url("../../img/icons/arrow-orange_dwn.svg") no-repeat center/cover;
+    }
+}
+.support {
+    .faq-title {
+        font-size: 24px;
+    }
+}

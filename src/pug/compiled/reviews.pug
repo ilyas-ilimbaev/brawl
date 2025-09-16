@@ -1,0 +1,127 @@
+extends ./../layouts/main.pug
+
+block variables
+    - const title = "Отзывы";
+    - const currentPage = 'reviews.html';
+block content
+    .wrapper
+        include ./../blocks/header.pug
+        main.main
+            .large-container
+                .main__wrap
+                    include ./../sections/sidenav.pug
+                    .content
+                        include ./../sections/reviews.pug
+    script.
+        // Получаем необходимые элементы
+        const sortSelect = document.querySelector('.reviews__sort-select');
+        const sortSelectCustom = document.querySelector('.reviews__sort-select-custom');
+        const sortListItems = document.querySelectorAll('.reviews__sort-list li');
+        const selectedSpan = sortSelect.querySelector('span');
+
+        // Обработчик события клика на reviews__sort-select
+
+        sortSelect.addEventListener('click', () => {
+            sortSelectCustom.classList.toggle('active'); // Переключаем класс active
+
+            // Скрываем/показываем список
+            if (sortSelectCustom.classList.contains('active')) {
+                sortSelectCustom.style.display = 'block'; // Показываем список при активном состоянии
+            } else {
+                sortSelectCustom.style.display = 'none'; // Скрываем список, когда активность отключена
+            }
+        });
+
+        // Обработчик события клика на элементы списка
+        sortListItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const selectedText = item.textContent; // Получаем текст выбранного элемента
+                selectedSpan.textContent = selectedText; // Обновляем текст в span
+                sortSelectCustom.classList.remove('active'); // Убираем класс active
+                sortSelectCustom.style.display = 'none'; // Скрываем список
+
+                // Переключение местами элементов в span и списке
+                sortListItems.forEach(i => {
+                    i.style.display = i.textContent === selectedText ? 'none' : 'block'; // Скрываем выбранный элемент
+                });
+            });
+        });
+
+        // Скрываем список при клике вне него (добавьте это, если нужно)
+        document.addEventListener('click', (event) => {
+            if (!sortSelect.contains(event.target)) {
+                sortSelectCustom.classList.remove('active');
+                sortSelectCustom.style.display = 'none';
+            }
+        });
+
+        // Получаем все элементы с классом reviews__card-desc
+        const reviewDescElements = document.querySelectorAll('.reviews__card-desc');
+
+        // Создаем функцию для создания всплывающего окна
+        function createPopup(text, parentCard) {
+            // Проверяем, если родительская карточка существует
+            if (!parentCard) {
+                console.error('Родительская карточка не найдена!');
+                return;
+            }
+
+            // Проверяем, если всплывающее окно уже существует, чтобы избежать дублирования
+            if (parentCard.querySelector('.reviews__card-popup')) return;
+
+            // Создаем новый блок reviews__card-popup
+            const popup = document.createElement('div');
+            popup.classList.add('reviews__card-popup');
+
+            // Создаем контейнер для всплывающего окна
+            const popupWrap = document.createElement('div');
+            popupWrap.classList.add('reviews__card-popup-wrap');
+
+            // Создаем контент для всплывающего окна
+            const content = document.createElement('p');
+            content.textContent = text;
+
+            // Добавляем контент в контейнер
+            popupWrap.appendChild(content);
+
+            // Добавляем кнопку закрытия
+            const closeButton = document.createElement('button');
+            closeButton.classList.add('reviews__popup-close');
+
+            // Закрываем всплывающее окно при нажатии на кнопку
+            closeButton.addEventListener('click', () => {
+                popup.remove(); // Удаляем всплывающее окно
+            });
+
+            // Добавляем кнопку закрытия в всплывающее окно
+            popup.appendChild(closeButton);
+
+            // Добавляем контейнер во всплывающее окно
+            popup.appendChild(popupWrap);
+
+            // Находим элемент reviews__card
+            const cardElement = parentCard; // используем переданный parentCard
+
+            // Проверяем, существует ли элемент reviews__card
+            if (!cardElement) {
+                console.error('.reviews__card не найдена внутри родительской карточки!');
+                return;
+            }
+
+            // Добавляем всплывающее окно в карточку
+            cardElement.appendChild(popup);
+        }
+
+        // Добавляем обработчик событий для каждого элемента reviews__card-desc
+        reviewDescElements.forEach(desc => {
+            desc.addEventListener('click', (event) => {
+                // Получаем текст из параграфа
+                const text = desc.querySelector('p').textContent;
+
+                // Получаем родительский элемент карточки отзыва
+                const parentCard = desc.closest('.reviews__card');
+
+                // Создаем всплывающее окно с текстом внутри родительской карточки
+                createPopup(text, parentCard);
+            });
+        });

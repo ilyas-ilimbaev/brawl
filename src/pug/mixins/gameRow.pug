@@ -1,0 +1,9 @@
+mixin gameRow(productImage, productName, price, sales, amount, total)
+    .d-flex-st
+        .d-flex-st.tableGames-prods
+            .tableGames-prods__img
+                img(src=productImage, alt=productName)
+            .tableGames-prods__name.f-12-500 #{productName}
+        .d-flex-st.tableGames-price.f-12-500 #{price}
+        .d-flex-st.tableGames-sales.f-12-500 #{sales}
+        .d-flex-st.tableGames-amount.f-12-500 #{amount}

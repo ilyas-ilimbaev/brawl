@@ -1,0 +1,16 @@
+extends ./../layouts/main.pug
+
+block variables
+    - const title = "Пополнение игр";
+    - const currentPage = 'repln.html';
+    - const page = 'repln';
+    - const cardAdvertShow = true;
+block content
+    .wrapper
+        include ./../blocks/header.pug
+        main.main
+            .large-container
+                .main__wrap
+                    include ./../sections/sidenav.pug
+                    .content
+                        include ./../blocks/top-games.pug

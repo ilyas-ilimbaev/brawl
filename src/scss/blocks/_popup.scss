@@ -1,0 +1,179 @@
+.popup{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+    transform: scale(0);
+    transition: all .3s ease-in-out;
+    user-select: none;
+    &.active {
+        transform: scale(1);
+        user-select: auto;
+    }
+    &.st {
+        .popup__wrapper {
+            max-width: 441px;
+            height: auto;
+            padding: 44px 22px 33px 22px;
+            background-color: var(--color-white);
+            border-radius: 15px;
+        }
+        .popup__desc {
+            margin-top: 10px;
+            p {
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 1.5;
+            }
+        }
+        .popup__btn {
+            display: block;
+            margin: 0 auto;
+            margin-top: 20px;
+            color: var(--color-white);
+            background-color: var(--color-purple-blue);
+            &::before {
+                display: none;
+            }
+        }
+    }
+    &.mini {
+        .popup__wrapper {
+            max-width: 441px;
+            height: 158px;
+        }
+        &.prod {
+            .popup__wrapper {
+                padding: 44px 22px 33px 22px;
+                background-color: var(--color-black-blue);
+                border-radius: 30px;
+            }
+            .popup__close {
+                svg {
+                    stroke: var(--color-white);
+                    path {
+                        fill: var(--color-white);
+                    }
+                }
+            }
+        }
+        &.lk{
+            .popup__wrapper {
+                padding: 55px 24px;
+                background-color: var(--color-white);
+                border-radius: 10px;
+            }
+            &__desc {
+                p{
+                    color: var(--color-transport-black);
+                }
+            }
+        }
+    }
+    &__wrapper {
+        position: relative;
+        width: 100%;
+        z-index: 1;
+        .blur{
+            position: absolute;
+            width: 234px;
+            height: 124px;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-image: url("@longWayImg/layer-blur.svg");
+            z-index: -1;
+            &.bt-r {
+                right: 0;
+                bottom: 0;
+            }
+        }
+    }
+    &__close {
+        position: absolute;
+        top: 22px;
+        right: 22px;
+        width: 11px;
+        height: 11px;
+        display: flex;
+        cursor: pointer;
+    }
+    &__overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #000;
+        opacity: 0;
+        z-index: -1;
+    }
+    &__title{
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 1;
+        color: var(--color-white);
+        text-align: center;
+    }
+    &__desc {
+        &-img {
+            margin-bottom: 20px;
+        }
+        img, picture {
+            width: 100%;
+            height: 200px;
+            box-shadow: 0px 0px 6px 0px var(--color-black);
+            border-radius: 10px;
+        }
+        p{
+            font-size: 15px;
+            line-height: 1;
+        }
+    }
+    &__btns {
+        margin-top: 30px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    &__btn {
+        padding: 8px 0;
+        max-width: 191px;
+        width: 100%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        font-size: 12px;
+        font-weight: 500;
+        line-height: 1;
+        color: var(--color-transport-black);
+        background-color: var(--color-white);
+        border-radius: 30px;
+        &::before {
+            content: "";
+            position: relative;
+            display: block;
+            width: 20px;
+            height: 20px;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            border-radius: 50%;
+        }
+        &.enter::before {
+            background-image: url("@longWayImg/icons/check_alt.svg");
+            background-color: var(--color-green);
+            background-size: 50%;
+        }
+        &.cancel::before {
+            background-image: url("@longWayImg/icons/cancel.svg");
+            background-color: transparent;
+        }
+    }
+}

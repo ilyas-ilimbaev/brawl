@@ -1,0 +1,40 @@
+:root {
+    --color-white: #ffffff;
+    --color-white-trc-90: rgba(255,255,255, 90%);
+    --color-white-trc-50: rgba(255,255,255, 50%);
+    --color-white-trc-30: rgba(255,255,255, 30%);
+    --color-white-trc-10: rgba(255,255,255, 10%);
+    --color-black: #000000;
+    --color-black-amber: #010101;
+    --color-black-trc-50: rgba(0, 0, 0, 50%);
+    --color-black-trc-30: rgba(0, 0, 0, 30%);
+    --color-transport-black: #1D1D1D;
+    --color-signal-black: #272727;
+    --color-melon-yellow-trc-20: rgba(244,176,0, 20%);
+    --color-melon-yellow-trc-50: rgba(244,176,0, 50%);
+    --color-melon-yellow-trc-80: rgba(244,176,0, 80%);
+    --color-purple-blue: #2E4666;
+    --color-green-blue: #202E40;
+    --color-light-grey: #D9D9D9;
+    --color-black-blue: #111821;
+    --color-black-sea: #1E4A82;
+    --color-distant-blue: #446590;
+    --color-umber-grey: #2C2C2C;
+    --color-fluorescent-red: #F40000;
+    --color-melon-yellow: #F4B000;
+    --color-fiery-red-orange: #FF6B27;
+    --color-pink: #a00be5;
+    --color-blue-purple: #B420F8;
+    --color-intense-violet: #5B2785;
+    --color-intense-violet-trc-50: rgba(91, 39, 133, 50%);
+    --color-green: #1ED600;
+    --color-fluorescent-red-2: #D60000;
+    //gradient
+    --linear-gradient: linear-gradient(130deg, rgba(0,0,0,1) 0%, rgba(70,54,13,1) 38%, rgba(240,124,10,1) 100%);
+    //box shadow
+    --box-shadow: 0 0 20px 0 rgba(244,176,0, 50%);
+    --box-shadow-2: 0 0 5px 2px rgba(244,176,0, 50%);
+    --box-shadow-blur-10: 0 0 10px 0 rgba(244,176,0, 100%);
+    --box-shadow-blur-15: 0 0 15px 0 rgba(244,176,0, 50%);
+    --base-fonts: "Montserrat";
+}

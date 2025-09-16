@@ -1,0 +1,133 @@
+.admpnl
+    .admpnl__row
+        .admpnl__col
+            .pd-19-50-39.fill-gblue.br-10
+                .d-flex-st.gap-15.justify-between.mb-10
+                    form.admpnl__search
+                        input.admpnl__search-field(type="text" placeholder="Поиск по купонам")
+                        button.admpnl__search-btn(type="button")
+                    .d-flex-st.gap-15
+                        button.btn-style-v1.fill-yl.narrowed Сгенерировать купон
+                        button.btn-style-v1.fill-pblue.narrowed.ml-auto
+                            svg(width='51', height='60', viewBox='0 0 51 60', fill='none', xmlns='http://www.w3.org/2000/svg')
+                                path(fill-rule='evenodd', clip-rule='evenodd', d='M50.5 59.4009V22.0587C50.5 21.2625 50.192 20.499 49.6437 19.9363L31.075 0.877532C30.5275 0.315625 29.7854 0 29.0116 0H8.89416C7.28165 0 5.97445 1.34315 5.97445 3V26.925H3.41971C1.8072 26.925 0.500002 28.2681 0.500002 29.925V46.2C0.500002 47.8569 1.8072 49.2 3.41971 49.2H5.97445V56.25V57C5.97445 58.6569 7.28165 60 8.89416 60H46.8504H49.9169C50.2389 60 50.5 59.7318 50.5 59.4009ZM9.62409 3.75H28.1762V22.9151H46.8504V26.925H9.62409V3.75ZM9.62409 56.25H46.8504V49.2H9.62409V56.25ZM18.8762 45.15V31.71H20.4085L25.8622 41.1506L31.2464 31.71H32.7787L32.7974 45.15H31.0035L30.9861 35.3493L26.2572 43.518H25.3977L20.6701 35.4103V45.15H18.8762ZM36.7229 31.71V45.15H45.6736V43.4796H38.5915V31.71H36.7229ZM5.02213 45.15L9.93583 38.2621L5.32111 31.71H7.45133L11.1096 36.8655L14.7389 31.71H16.7757L12.1658 38.199L17.1121 45.15H14.9632L11.0417 39.6098L7.17103 45.15H5.02213Z', fill='#F4B000')
+                            span Скачать в xml
+                .sliderWrapp.tableWrapp
+                    .d-flex-st.gap-15.mb-15
+                        button.btn-tbl-th ID купона
+                        button.btn-tbl-th
+                            span Вид купона
+                            svg(width='8', height='6', viewBox='0 0 8 6', fill='none', xmlns='http://www.w3.org/2000/svg')
+                                path(d='M4 6L7.4641 0H0.535898L4 6Z', fill='#F4B000')
+                        button.btn-tbl-th
+                            span Тип купона
+                            svg(width='8', height='14', viewBox='0 0 8 14', fill='none', xmlns='http://www.w3.org/2000/svg')
+                                path(d='M4 0L7.4641 6H0.535898L4 0Z', fill='#F4B000')
+                                path(d='M4 14L7.4641 8H0.535898L4 14Z', fill='#F4B000', fill-opacity='0.5')
+                        button.btn-tbl-th
+                            span Статус купона
+                        button.btn-tbl-th Кол-во доступных активаций
+                        button.btn-tbl-th
+                            span Примечание
+                    .swiper.mySwiper
+                        .swiper-wrapper
+                            .swiper-slide
+                                table.admpnl-table.admpnl-table__coupons
+                                    tbody
+                                        +tableBodyRowCoupon({
+                                            id: 'XZ837A5',
+                                            couponType: 'Купон на скидку',
+                                            couponCategory: 'Ручной',
+                                            couponStatus: 'Доступен для активации',
+                                            availableActivations: '80',
+                                            notes: '',
+                                        })
+                                        +tableBodyRowCoupon({
+                                            id: 'XZ837A5',
+                                            couponType: 'Купон на скидку',
+                                            couponCategory: 'Ручной',
+                                            couponStatus: 'Доступен для активации',
+                                            availableActivations: '80',
+                                            notes: '',
+                                        })
+                                        +tableBodyRowCoupon({
+                                            id: 'XZ837A5',
+                                            couponType: 'Купон на скидку',
+                                            couponCategory: 'Ручной',
+                                            couponStatus: 'Доступен для активации',
+                                            availableActivations: '80',
+                                            notes: '',
+                                        })
+                                        +tableBodyRowCoupon({
+                                            id: 'XZ837A5',
+                                            couponType: 'Купон на скидку',
+                                            couponCategory: 'Ручной',
+                                            couponStatus: 'Доступен для активации',
+                                            availableActivations: '80',
+                                            notes: '',
+                                        })
+                                        +tableBodyRowCoupon({
+                                            id: 'XZ837A5',
+                                            couponType: 'Купон на скидку',
+                                            couponCategory: 'Ручной',
+                                            couponStatus: 'Доступен для активации',
+                                            availableActivations: '80',
+                                            notes: '',
+                                        })
+                                        +tableBodyRowCoupon({
+                                            id: 'XZ837A5',
+                                            couponType: 'Купон на скидку',
+                                            couponCategory: 'Ручной',
+                                            couponStatus: 'Доступен для активации',
+                                            availableActivations: '80',
+                                            notes: '',
+                                        })
+                                        +tableBodyRowCoupon({
+                                            id: 'XZ837A5',
+                                            couponType: 'Купон на скидку',
+                                            couponCategory: 'Ручной',
+                                            couponStatus: 'Доступен для активации',
+                                            availableActivations: '80',
+                                            notes: '',
+                                        })
+                                        +tableBodyRowCoupon({
+                                            id: 'XZ837A5',
+                                            couponType: 'Купон на скидку',
+                                            couponCategory: 'Ручной',
+                                            couponStatus: 'Доступен для активации',
+                                            availableActivations: '80',
+                                            notes: '',
+                                        })
+                                        +tableBodyRowCoupon({
+                                            id: 'XZ837A5',
+                                            couponType: 'Купон на скидку',
+                                            couponCategory: 'Ручной',
+                                            couponStatus: 'Доступен для активации',
+                                            availableActivations: '80',
+                                            notes: '',
+                                        })
+                                        +tableBodyRowCoupon({
+                                            id: 'XZ837A5',
+                                            couponType: 'Купон на скидку',
+                                            couponCategory: 'Ручной',
+                                            couponStatus: 'Доступен для активации',
+                                            availableActivations: '80',
+                                            notes: '',
+                                        })
+                                        +tableBodyRowCoupon({
+                                            id: 'XZ837A5',
+                                            couponType: 'Купон на скидку',
+                                            couponCategory: 'Ручной',
+                                            couponStatus: 'Доступен для активации',
+                                            availableActivations: '80',
+                                            notes: '',
+                                        })
+                                        +tableBodyRowCoupon({
+                                            id: 'XZ837A5',
+                                            couponType: 'Купон на скидку',
+                                            couponCategory: 'Ручной',
+                                            couponStatus: 'Доступен для активации',
+                                            availableActivations: '80',
+                                            notes: '',
+                                        })
+                    .swiper-scrollbar

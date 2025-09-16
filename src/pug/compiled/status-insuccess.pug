@@ -1,0 +1,13 @@
+extends ./../layouts/main.pug
+
+block variables
+    - const title = "Что-то пошло не так, платеж отменен";
+block content
+    .wrapper
+        include ./../blocks/header.pug
+        main.main
+            .large-container
+                .main__wrap
+                    include ./../sections/sidenav.pug
+                    .content
+                        include ./../blocks/status-error.pug

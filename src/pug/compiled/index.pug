@@ -1,0 +1,15 @@
+extends ./../layouts/main.pug
+
+block variables
+    - const title = "Главная";
+    - const currentPage = 'index.html';
+    - const showGamesHeader = true;
+block content
+    .wrapper
+        include ./../blocks/header.pug
+        include ./../blocks/sidebar.pug
+        main.main
+            .large-container
+                .main__wrap
+                    include ./../sections/sidenav.pug
+                    include ./../sections/content.pug

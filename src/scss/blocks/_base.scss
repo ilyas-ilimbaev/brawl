@@ -1,0 +1,112 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: local('Montserrat Regular'), local('Montserrat-Regular'),
+        url('../fonts/montserrat/Montserrat-Regular.woff2') format('woff2'),
+        url('../fonts/montserrat/Montserrat-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: local('Montserrat Bold'), local('Montserrat-Bold'),
+        url('../fonts/montserrat/Montserrat-Bold.woff2') format('woff2'),
+        url('../fonts/montserrat/Montserrat-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: local('Montserrat Light'), local('Montserrat-Light'),
+        url('../fonts/montserrat/Montserrat-Light.woff2') format('woff2'),
+        url('../fonts/montserrat/Montserrat-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: local('Montserrat Medium'), local('Montserrat-Medium'),
+        url('../fonts/montserrat/Montserrat-Medium.woff2') format('woff2'),
+        url('../fonts/montserrat/Montserrat-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: local('Montserrat ExtraBold'), local('Montserrat-ExtraBold'),
+        url('../fonts/montserrat/Montserrat-ExtraBold.woff2') format('woff2'),
+        url('../fonts/montserrat/Montserrat-ExtraBold.woff') format('woff');
+    font-weight: 800;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: local('Montserrat SemiBold'), local('Montserrat-SemiBold'),
+        url('../fonts/montserrat/Montserrat-SemiBold.woff2') format('woff2'),
+        url('../fonts/montserrat/Montserrat-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+}
+body {
+	margin: 0;
+	padding: 0;
+	font-family: var(--base-fonts);
+	background-color: var(--color-black-blue);
+    &.noscroll {
+        overflow: hidden;
+    }
+}
+.container {
+	margin: 0 auto;
+	padding: 0 15px;
+	max-width: 1820px;
+}
+.large-container {
+	margin: 0 auto;
+	padding: 0 30px;
+	max-width: 1850px;
+}
+.wrapper {
+    position: relative;
+    z-index: 1;
+    &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 5%;
+        max-width: 1400px;
+        width: 100%;
+        height: 880px;
+        background: url("../img/icons/bg_main.svg") no-repeat center/cover;
+        z-index: -1;
+    }
+}
+.main__wrap {
+	display: flex;
+	justify-content: space-between;
+	gap: 26px;
+}
+.main {
+    position: relative;
+	padding-top: 10px;
+}
+
+.product, .support {
+    .swiper-slide {
+        height: auto;
+        -webkit-box-sizing: border-box;
+        box-sizing: border-box;
+    }
+    .swiper-scrollbar.swiper-scrollbar-vertical, .swiper-vertical>.swiper-scrollbar {
+        width: 2px;
+        display: flex;
+        justify-content: center;
+        background-color: var(--color-white-trc-50);
+    }
+    .swiper-scrollbar-drag {
+        flex-shrink: 0;
+        width: 4.5px;
+        background-color: var(--color-melon-yellow);
+        border-radius: 2px;
+    }
+}
+@import "../mixins/mixins";

@@ -1,0 +1,24 @@
+mixin tableBodyRowCoupon(data)
+    tr
+        td
+            .admpnl-table__item
+                button.btn-tbl-tb.id-prods= data.id
+        td
+            .admpnl-table__item.d-flex-st.gap-5
+                span.f-12-500= data.couponType
+                .admpnl-table__img
+                    img(src="@imgAdmin/icons/admin/coupon/discount.png", alt="discount")
+        td
+            .admpnl-table__item
+                span.f-12-500= data.couponCategory
+        td
+            .admpnl-table__item.d-flex-st.gap-5
+                span.f-12-500= data.couponStatus
+                .admpnl-table__img
+                    img(src="@imgAdmin/icons/admin/coupon/aviable.png", alt="available")
+        td
+            .admpnl-table__item
+                span.f-12-500= data.availableActivations
+        td
+            .admpnl-table__item
+                span.f-12-500= data.notes
